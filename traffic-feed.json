@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-11-28T10:17:12.110162+00:00",
+  "updated_at": "2026-11-28T18:19:09.922870+00:00",
   "source": "Traffic Wales",
   "items": [
+    {
+      "title": "M4 : Eastbound : J42 Earlswood to J41 Pentyla/Baglan : 29/11/26-01/12/26 2000-0600 : Roadworks : Closed : Diversions in place :",
+      "description": "Description: M4 : Eastbound : J42 Earlswood to J41 Pentyla/Baglan : 29/11/26-01/12/26 2000-0600 : Roadworks : Closed : Diversions in place :, Start time: 29/11/2026 20:00 , End Date: 01/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/11/2026 10:57",
+      "url": "https://traffic.wales/road-traffic-alerts/596251"
+    },
+    {
+      "title": "M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :",
+      "description": "Description: M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :, Start time: 02/12/2026 20:00 , End Date: 04/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/11/2026 10:53",
+      "url": "https://traffic.wales/road-traffic-alerts/596250"
+    },
     {
       "title": "A465 : Southbound : Aberdulais to Neath : 03/12/26-04/12/26 2000-0100 : Carriageway maintenance : Closed : Diversions in place :",
       "description": "Description: A465 : Southbound : Aberdulais to Neath : 03/12/26-04/12/26 2000-0100 : Carriageway maintenance : Closed : Diversions in place :, Start time: 03/12/2026 20:00 , End Date: 04/12/2026 1:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/11/2026 8:11",

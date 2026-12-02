@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T20:54:24.987737+00:00",
+  "updated_at": "2026-12-02T16:29:40.344406+00:00",
   "source": "Traffic Wales",
   "items": [
     {
-      "title": "A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern",
-      "description": "Description: A4232 : Now clear : Northbound : A48 Interchange to M4 J33 Capel Llanilltern, Start time: 01/12/2026 20:40 , Expected end time: 01/12/2026 19:35, Severity: Moderate, Source: Welsh Government, Last updated: 01/12/2026 20:40",
-      "url": "https://traffic.wales/road-traffic-alerts/596339"
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion :, Start time: 02/12/2026 14:19 , Expected end time: 02/12/2026 18:19, Severity: Moderate, Source: Welsh Government, Last updated: 02/12/2026 14:19",
+      "url": "https://traffic.wales/road-traffic-alerts/596364"
     },
     {
       "title": "M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :",

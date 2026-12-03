@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-02T16:29:40.344406+00:00",
+  "updated_at": "2026-12-03T18:23:21.558732+00:00",
   "source": "Traffic Wales",
   "items": [
     {
-      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion :",
-      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion :, Start time: 02/12/2026 14:19 , Expected end time: 02/12/2026 18:19, Severity: Moderate, Source: Welsh Government, Last updated: 02/12/2026 14:19",
-      "url": "https://traffic.wales/road-traffic-alerts/596364"
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 03/12/2026 16:22 , Expected end time: 03/12/2026 18:22, Severity: Moderate, Source: Welsh Government, Last updated: 03/12/2026 16:22",
+      "url": "https://traffic.wales/road-traffic-alerts/596397"
+    },
+    {
+      "title": "A487 : Both directions : Llanrhystyd to Llanfarian : Incident : Accident : Closed : Diversion : Until further notice",
+      "description": "Description: A487 : Both directions : Llanrhystyd to Llanfarian : Incident : Accident : Closed : Diversion : Until further notice, Start time: 03/12/2026 15:53 , Expected end time: 03/12/2026 20:00, Severity: Road closure, Source: Welsh Government, Last updated: 03/12/2026 15:53",
+      "url": "https://traffic.wales/road-traffic-alerts/596393"
     },
     {
       "title": "M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :",
-      "description": "Description: M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :, Start time: 02/12/2026 20:00 , End Date: 04/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/11/2026 10:53",
+      "description": "Description: M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :, Start time: 02/12/2026 20:00 , End Date: 04/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 02/12/2026 20:00",
       "url": "https://traffic.wales/road-traffic-alerts/596250"
     },
     {

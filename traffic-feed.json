@@ -1,31 +1,11 @@
 {
-  "updated_at": "2026-12-03T18:23:21.558732+00:00",
+  "updated_at": "2026-12-04T09:45:36.403973+00:00",
   "source": "Traffic Wales",
   "items": [
     {
-      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
-      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 03/12/2026 16:22 , Expected end time: 03/12/2026 18:22, Severity: Moderate, Source: Welsh Government, Last updated: 03/12/2026 16:22",
-      "url": "https://traffic.wales/road-traffic-alerts/596397"
-    },
-    {
-      "title": "A487 : Both directions : Llanrhystyd to Llanfarian : Incident : Accident : Closed : Diversion : Until further notice",
-      "description": "Description: A487 : Both directions : Llanrhystyd to Llanfarian : Incident : Accident : Closed : Diversion : Until further notice, Start time: 03/12/2026 15:53 , Expected end time: 03/12/2026 20:00, Severity: Road closure, Source: Welsh Government, Last updated: 03/12/2026 15:53",
-      "url": "https://traffic.wales/road-traffic-alerts/596393"
-    },
-    {
-      "title": "M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :",
-      "description": "Description: M4 : Eastbound : J41 Pentyla/Baglan : 02/12/26-04/12/26 2000-0600 : Entry slip road closed : Exit slip road closed : Diversions in place : Roadworks :, Start time: 02/12/2026 20:00 , End Date: 04/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 02/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596250"
-    },
-    {
-      "title": "A465 : Southbound : Aberdulais to Neath : 03/12/26-04/12/26 2000-0100 : Carriageway maintenance : Closed : Diversions in place :",
-      "description": "Description: A465 : Southbound : Aberdulais to Neath : 03/12/26-04/12/26 2000-0100 : Carriageway maintenance : Closed : Diversions in place :, Start time: 03/12/2026 20:00 , End Date: 04/12/2026 1:00, Severity: Road closure, Source: Welsh Government, Last updated: 28/11/2026 8:11",
-      "url": "https://traffic.wales/road-traffic-alerts/596235"
-    },
-    {
-      "title": "M4 : Eastbound : J38 Margam : 23/11/26-04/12/26 2000-0600 : Environmental work : Onslip closed : Diversions in place :",
-      "description": "Description: M4 : Eastbound : J38 Margam : 23/11/26-04/12/26 2000-0600 : Environmental work : Onslip closed : Diversions in place :, Start time: 23/11/2026 20:00 , End Date: 04/12/2026 6:00, Severity: Moderate, Source: Welsh Government, Last updated: 23/11/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/595914"
+      "title": "A48M : Westbound : M4 J29 Castleton to M4 J29A St Mellons : Congestion : Incident : Delays",
+      "description": "Description: A48M : Westbound : M4 J29 Castleton to M4 J29A St Mellons : Congestion : Incident : Delays, Start time: 04/12/2026 9:25 , Expected end time: 04/12/2026 14:24, Severity: Moderate, Source: Welsh Government, Last updated: 04/12/2026 9:25",
+      "url": "https://traffic.wales/road-traffic-alerts/596413"
     },
     {
       "title": "A483 : Both directions : Newtown to Welshpool : Road closed : Carriageway maintenance : Monday to Friday working : 19/11/26-18/12/26 2000-0600 : Diversions in place :",

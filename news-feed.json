@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:22 UTC",
+  "updated_at": "2026-12-05 20:50 UTC",
   "events": [
     {
       "title": "Police investigate after urban explorers enter hospital sites and share patient records",
@@ -9,18 +9,25 @@
       "published": "Sat, 05 Dec 2026 07:10:59 GMT"
     },
     {
-      "title": "I planned to travel and run a marathon - then bowel disease left me fighting for my life",
-      "description": "Megan Turnpenney was left needing the toilet up to 30 times a day as she battled the condition.",
-      "url": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o?at_medium=RSS&at_campaign=rss",
+      "title": "Rugby club plans £1.5m rebuild after fire destroyed building and memorabilia",
+      "description": "The blaze destroyed the clubhouse and all the historical trophies and memorabilia inside.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9pw3v1vlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sat, 05 Dec 2026 07:19:53 GMT"
+      "published": "Sat, 05 Dec 2026 20:24:39 GMT"
+    },
+    {
+      "title": "Multi-millionaire businesswoman says she gets 'daily' reports of bullying at WRU",
+      "description": "The former board member at Cardiff Rugby has \"serious and urgent concerns\" about culture at the WRU.",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p7gjry2zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 05 Dec 2026 11:29:04 GMT"
     },
     {
       "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
       "description": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
       "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 20:19:27 GMT"
+      "published": "Sat, 05 Dec 2026 08:53:13 GMT"
     },
     {
       "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
@@ -30,6 +37,20 @@
       "published": "Sat, 05 Dec 2026 06:02:51 GMT"
     },
     {
+      "title": "Murder suspect Aaron Cook dies in prison",
+      "description": "Nicholas \"Brian\" Parfitt, from Trevethin, was a 74-year-old grandfather, and died in April.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2j10y0qro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 05 Dec 2026 15:38:38 GMT"
+    },
+    {
+      "title": "I planned to travel and run a marathon - then bowel disease left me fighting for my life",
+      "description": "Megan Turnpenney was left needing the toilet up to 30 times a day as she battled the condition.",
+      "url": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 05 Dec 2026 07:19:53 GMT"
+    },
+    {
       "title": "Pet put down after dog attack as owner calls for law change",
       "description": "Marley had to be put down after being attacked by a much larger dog while out on a walk.",
       "url": "https://www.bbc.co.uk/news/articles/cmlyd9032rkeo?at_medium=RSS&at_campaign=rss",
@@ -37,11 +58,11 @@
       "published": "Fri, 04 Dec 2026 17:19:56 GMT"
     },
     {
-      "title": "Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead",
-      "description": "A total of 59 surgeries were cancelled this year when NHS officials paused referrals.",
-      "url": "https://www.bbc.co.uk/news/articles/cq62pvplynedo?at_medium=RSS&at_campaign=rss",
+      "title": "Arrest made as man who died after cherry picker 'fall' is named",
+      "description": "Scott Sebury died during the incident in North Luton Place in Adamsdown.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxeqxw7z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 19:24:07 GMT"
+      "published": "Sat, 05 Dec 2026 09:01:14 GMT"
     },
     {
       "title": "£4k fine for council 'persistently' failing to translate English into Welsh",
@@ -58,32 +79,11 @@
       "published": "Fri, 04 Dec 2026 18:30:49 GMT"
     },
     {
-      "title": "Hospital doors destroyed when car ploughed into them still broken 3 years on",
-      "description": "A car crashed through the main entrance to the hospital in 2023 but the revolving door still has not been replaced.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw27k2yzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 10:01:02 GMT"
-    },
-    {
-      "title": "Watch parcel thief caught on camera as trousers fall down",
-      "description": "Parcel thefts from doorsteps are on the rise across Wales.",
-      "url": "https://www.bbc.co.uk/news/videos/c63rg10pdy0qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 12:19:27 GMT"
-    },
-    {
       "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
       "description": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
       "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Fri, 04 Dec 2026 06:07:31 GMT"
-    },
-    {
-      "title": "There's an app for that - smartphones replacing sheepdogs to move farmer's flock",
-      "description": "Farmer Hywel Morgan says it is a game changer for his sheep in Bannau Brycheiniog.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d7v32p9q0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 15:05:28 GMT"
     },
     {
       "title": "Magpie gets millions of views after chasing pets, stealing and befriending villagers",
@@ -135,53 +135,25 @@
       "published": "Tue, 24 Nov 2026 16:02:20 GMT"
     },
     {
-      "title": "Wales ready to deliver in World Cup play-off",
-      "description": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+      "title": "Norway mauling shows Wales' dream is long way off",
+      "description": "Rhian Wilkinson says Wales have to accept they are not yet at the level of Women's World Cup teams after their bid for Brazil 2027 ends in humiliating defeat in Norway.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crly5gjyd8w0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 16:19:28 GMT"
+      "published": "Sat, 05 Dec 2026 20:27:38 GMT"
     },
     {
-      "title": "Ospreys humbled at home by champions Leinster",
-      "description": "Ospreys are again humbled at their new St Helen's home as United Rugby Championship holders Leinster eased to a seven-try victory.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq3dgm38ld83o?at_medium=RSS&at_campaign=rss",
+      "title": "Connacht seal bonus-point win against Scarlets",
+      "description": "Connacht complete a miserable weekend for Welsh sides by defeating Scarlets in the United Rugby Championship (URC) in Llanelli.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckm2mr8zdy56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 21:38:54 GMT"
+      "published": "Sat, 05 Dec 2026 19:23:55 GMT"
     },
     {
-      "title": "Edinburgh battle back to beat Dragons and go top of URC",
-      "description": "Edinburgh dominate final quarter at Hive Stadium to beat plucky Dragons and move top of the United Rugby Championship (URC).",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm9q8pr7pzd0o?at_medium=RSS&at_campaign=rss",
+      "title": "Five-try Ulster overpower Cardiff for first URC win",
+      "description": "Ulster record their first United Rugby Championship win of the 2026-27 season, scoring five tries against Cardiff at the Arms Park.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm20vj11y198o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 21:47:49 GMT"
-    },
-    {
-      "title": "Rees-Zammit brace as Bristol hold off Bath to clinch win",
-      "description": "Bristol hold-off a Bath comeback to seal an impressive 38-26 victory and leapfrog their rivals in the Prem table and move up to second.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvp86y9zp360o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 21:40:02 GMT"
-    },
-    {
-      "title": "How Brighton-style data helped Swans hire new boss",
-      "description": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 15:26:14 GMT"
-    },
-    {
-      "title": "Olympic and world champion Barker forced to retire",
-      "description": "Elinor Barker says she was left with no choice but to step away from cycling as she continues to recover from a crash while training in the summer.",
-      "url": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 08:00:56 GMT"
-    },
-    {
-      "title": "Welsh rugby has chance to draw a line at summit, says Jones",
-      "description": "Former Wales and British and Irish Lions captain Alun Wyn Jones leads Ospreys delegation to Parliament in their fight for survival.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck62p0gy733ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 10:30:37 GMT"
+      "published": "Sat, 05 Dec 2026 17:16:56 GMT"
     },
     {
       "title": "Trawiad, awtistiaeth a chanser - dwy flynedd heriol dyn o Wynedd",
@@ -189,6 +161,13 @@
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cqy80yl9myxzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sat, 05 Dec 2026 07:08:37 GMT"
+    },
+    {
+      "title": "Gobeithion Cymru o gyrraedd Cwpan y Byd drosodd ar ôl colli yn erbyn Norwy",
+      "description": "Colli oedd hanes Cymru yn erbyn Norwy yn ail gymal rownd derfynol gemau ail gyfle Cwpan y Byd.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6lywx1vd9lpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 05 Dec 2026 17:50:25 GMT"
     },
     {
       "title": "'Pobl yn colli dogfennau pwysig ac apwyntiadau ysbyty' oherwydd oedi post",
@@ -203,13 +182,6 @@
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cwdd15pv6z29o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sat, 05 Dec 2026 07:09:54 GMT"
-    },
-    {
-      "title": "Cwis: Cyfnod yr Adfent",
-      "description": "Â hithau'n gychwyn cyfnod yr Adfent, faint wyddost ti am y 24 diwrnod sy'n arwain at y Nadolig?",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cwm25je9j0j2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 05 Dec 2026 07:10:26 GMT"
     }
   ]
 }

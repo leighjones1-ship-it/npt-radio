@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 08:05 UTC",
+  "updated_at": "2026-12-06 20:53 UTC",
   "events": [
     {
       "title": "£70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary",
@@ -9,11 +9,39 @@
       "published": "Sun, 06 Dec 2026 07:58:59 GMT"
     },
     {
+      "title": "We don't invent English versions of Welsh place names, says mapping service after criticism",
+      "description": "Ordnance Survey said it works with authoritative Welsh bodies to ensure Welsh names were represented appropriately.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmg8gkdkvko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 06 Dec 2026 12:27:05 GMT"
+    },
+    {
+      "title": "BBC charter must say what it will do for Wales, former chair says",
+      "description": "Dame Elan Closs Stephens wants it to outline the minimum service due.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xz8jnwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 06 Dec 2026 19:46:36 GMT"
+    },
+    {
       "title": "First look at Matthew Rhys in new BBC drama Dragon Slayers",
       "description": "Matthew Rhys says he is \"thrilled\" to be playing former Sunday Times editor Sir Harry Evans.",
       "url": "https://www.bbc.co.uk/news/articles/c804w1yykx2ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sun, 06 Dec 2026 08:05:22 GMT"
+    },
+    {
+      "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+      "description": "Co-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 06 Dec 2026 19:01:03 GMT"
+    },
+    {
+      "title": "Thousand-day factory workers' strike retold in TV drama 25 years on",
+      "description": "The new series relives one of the longest strikes in British history that split a north Wales community.",
+      "url": "https://www.bbc.co.uk/news/articles/cqde13wer491o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 06 Dec 2026 16:10:50 GMT"
     },
     {
       "title": "Police investigate after urban explorers enter hospital sites and share patient records",
@@ -65,20 +93,6 @@
       "published": "Sat, 05 Dec 2026 07:19:53 GMT"
     },
     {
-      "title": "Pet put down after dog attack as owner calls for law change",
-      "description": "Marley had to be put down after being attacked by a much larger dog while out on a walk.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd9032rkeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 04 Dec 2026 17:19:56 GMT"
-    },
-    {
-      "title": "Arrest made as man who died after cherry picker 'fall' is named",
-      "description": "Scott Sebury died during the incident in North Luton Place in Adamsdown.",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxeqxw7z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 05 Dec 2026 09:01:14 GMT"
-    },
-    {
       "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
       "description": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
       "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
@@ -107,13 +121,6 @@
       "published": "Sat, 28 Nov 2026 12:30:41 GMT"
     },
     {
-      "title": "The little Welsh town that transformed a Strictly star's career",
-      "description": "Layton Williams credits living and working in a small Welsh town with transforming his career.",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2r8nr00mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 28 Nov 2026 07:22:49 GMT"
-    },
-    {
       "title": "Woman whose 'real-life ghost story' inspired TV series reveals scariest encounter",
       "description": "Liz Rich reveals what it was like living in one of Britain's most haunted homes in south Wales in 1989.",
       "url": "https://www.bbc.co.uk/news/articles/c8dx10y676eyo?at_medium=RSS&at_campaign=rss",
@@ -135,11 +142,18 @@
       "published": "Tue, 24 Nov 2026 16:02:20 GMT"
     },
     {
-      "title": "Norway mauling shows Wales' dream is long way off",
-      "description": "Rhian Wilkinson says Wales have to accept they are not yet at the level of Women's World Cup teams after their bid for Brazil 2027 ends in humiliating defeat in Norway.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crly5gjyd8w0o?at_medium=RSS&at_campaign=rss",
+      "title": "Wales feel the pain at someone else's party",
+      "description": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sat, 05 Dec 2026 20:27:38 GMT"
+      "published": "Sun, 06 Dec 2026 08:22:02 GMT"
+    },
+    {
+      "title": "Newport County eye big name FA Cup opponents",
+      "description": "Manager and former FA Cup winner Hayden Mullins is hoping for a glamour tie in Monday's third round draw.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8x07ejgr7po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 06 Dec 2026 16:55:47 GMT"
     },
     {
       "title": "Alexandersson 'happy man' after ideal Swansea start",
@@ -156,13 +170,6 @@
       "published": "Sun, 06 Dec 2026 04:20:13 GMT"
     },
     {
-      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
-      "description": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sun, 06 Dec 2026 06:23:39 GMT"
-    },
-    {
       "title": "Fish injury compounds Cardiff's defensive crisis",
       "description": "Cardiff City are down to their last centre-back standing after Will Fish became their latest defender to sustain an injury in the win over Lincoln City.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmlywx9898l7o?at_medium=RSS&at_campaign=rss",
@@ -177,6 +184,13 @@
       "published": "Sat, 05 Dec 2026 18:25:08 GMT"
     },
     {
+      "title": "Cyn-gadeirydd dros dro'r BBC am weld mwy o warchodaeth i wasanaethau'r BBC yng Nghymru",
+      "description": "Daw sylwadau'r Fonesig Elan Closs Stephens wrth i BBC Cymru wynebu toriadau o tua £9m yn y flwyddyn ariannol nesaf, gyda rhai rhaglenni'n dod i ben a swyddi'n cael eu colli.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6zxv9rqdxqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 06 Dec 2026 18:50:36 GMT"
+    },
+    {
       "title": "'Byw mewn fan a nofio gwyllt wedi newid fy mywyd ar ôl canser yn 21'",
       "description": "Mae Caris Hedd Bowen yn teimlo'n \"rhydd\" gan nad ydi hi'n gaeth i dalu rhent na morgais, ac mae'n byw yn agos at fyd natur.",
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cwp834rrngyjo?at_medium=RSS&at_campaign=rss",
@@ -184,25 +198,18 @@
       "published": "Sun, 06 Dec 2026 07:07:36 GMT"
     },
     {
-      "title": "Siân Eleri yn ymchwilio i beryglon gwenwyn methanol wedi marwolaeth Cymraes",
-      "description": "Y cyflwynydd Radio 1 o Gaernarfon sy'n ymchwilio i farwolaethau Greta Atteson a'i dyweddi Arno Quinton yn Fietnam yn 2024.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cqlym953jg9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sun, 06 Dec 2026 07:08:18 GMT"
-    },
-    {
-      "title": "'O'dd hi'n stompar': Oeddech chi'n y Maes B cyntaf 30 mlynedd yn ôl?",
-      "description": "Wrth i drefnwyr Maes B baratoi'r arlwy ar gyfer yr haf, bydd y digwyddiad yn Eisteddfod Genedlaethol 2027 yn nodi 30 mlynedd.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c699ekxe1yezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sun, 06 Dec 2026 07:10:40 GMT"
-    },
-    {
       "title": "'Mae rhyw naws yno sy'n dod â chysur' – atgofion a hiraeth am Goleg Llanymddyfri",
       "description": "Wrth i Goleg Llanymddyfri gau ei ddrysau ar ôl 178 mlynedd, mae cyn-ddisgyblion o sawl cenhedlaeth wedi bod yn rhannu atgofion.",
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ckm2myd2143go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sun, 06 Dec 2026 07:11:17 GMT"
+    },
+    {
+      "title": "Cyhoeddi gwrthwynebwyr Cymru yn rowndiau rhagbrofol Euro 2028",
+      "description": "Bydd Cymru'n wynebu Georgia, Cyprus ac enillydd y gêm rhwng Gwlad Belg a'r Almaen yn rowndiau rhagbrofol Euro 2028.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cqlyk3py4yveo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 06 Dec 2026 17:55:14 GMT"
     }
   ]
 }

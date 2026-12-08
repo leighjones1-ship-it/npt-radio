@@ -1,21 +1,11 @@
 {
-  "updated_at": "2026-12-08T03:40:16.352851+00:00",
+  "updated_at": "2026-12-08T14:53:16.764022+00:00",
   "source": "Traffic Wales",
   "items": [
-    {
-      "title": "M4 : Eastbound : J43 Llandarcy : Resurfacing work : and Entry slip road closed : Exit slip road closed : Diversions in place : 06/12/26-08/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J43 Llandarcy : Resurfacing work : and Entry slip road closed : Exit slip road closed : Diversions in place : 06/12/26-08/12/26 2000-0600 :, Start time: 06/12/2026 20:00 , End Date: 08/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 06/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596437"
-    },
     {
       "title": "M4 : Eastbound : J41 Pentyla/Baglan : Roadworks : Entry slip road closed : and Exit slip road closed : Diversions in place : 08/12/26-09/12/26 2000-0600 :",
       "description": "Description: M4 : Eastbound : J41 Pentyla/Baglan : Roadworks : Entry slip road closed : and Exit slip road closed : Diversions in place : 08/12/26-09/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 09/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 04/12/2026 13:45",
       "url": "https://traffic.wales/road-traffic-alerts/596436"
-    },
-    {
-      "title": "M4 : Eastbound : J42 Earlswood : Resurfacing work : Exit slip road closed : Diversions in place : 07/12/26-08/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J42 Earlswood : Resurfacing work : Exit slip road closed : Diversions in place : 07/12/26-08/12/26 2000-0600 :, Start time: 07/12/2026 20:00 , End Date: 08/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596435"
     },
     {
       "title": "M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :",

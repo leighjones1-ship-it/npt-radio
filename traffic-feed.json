@@ -1,21 +1,11 @@
 {
-  "updated_at": "2026-12-09T01:02:21.338844+00:00",
+  "updated_at": "2026-12-09T12:41:47.328837+00:00",
   "source": "Traffic Wales",
   "items": [
-    {
-      "title": "M4 : Eastbound : J41 Pentyla/Baglan : Roadworks : Entry slip road closed : and Exit slip road closed : Diversions in place : 08/12/26-09/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J41 Pentyla/Baglan : Roadworks : Entry slip road closed : and Exit slip road closed : Diversions in place : 08/12/26-09/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 09/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 08/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596436"
-    },
     {
       "title": "M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :",
       "description": "Description: M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :, Start time: 06/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 06/12/2026 20:00",
       "url": "https://traffic.wales/road-traffic-alerts/596434"
-    },
-    {
-      "title": "A465 : Eastbound : Brynmawr : Roadworks : Entry slip road closed : Diversions in place : 08/12/26-09/12/26 2000-0600 :",
-      "description": "Description: A465 : Eastbound : Brynmawr : Roadworks : Entry slip road closed : Diversions in place : 08/12/26-09/12/26 2000-0600 :, Start time: 08/12/2026 20:00 , End Date: 09/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 08/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596424"
     },
     {
       "title": "A4232 : Northbound : M4 J33 Capel Llanilltern to A48 Interchange : Roadworks : Road closed : Diversions in place : 07/12/26-10/12/26 2000-0600 :",

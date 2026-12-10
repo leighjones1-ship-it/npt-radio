@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10T03:39:13.156777+00:00",
+  "updated_at": "2026-12-10T18:54:20.526684+00:00",
   "source": "Traffic Wales",
   "items": [
+    {
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 10/12/2026 15:19 , Expected end time: 10/12/2026 19:19, Severity: Moderate, Source: Welsh Government, Last updated: 10/12/2026 15:19",
+      "url": "https://traffic.wales/road-traffic-alerts/596553"
+    },
     {
       "title": "M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :",
       "description": "Description: M4 : Eastbound : J38 Margam : Resurfacing work : Entry slip road closed : Diversions in place : 06/12/26-11/12/26 2000-0600 :, Start time: 06/12/2026 20:00 , End Date: 11/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 06/12/2026 20:00",
       "url": "https://traffic.wales/road-traffic-alerts/596434"
-    },
-    {
-      "title": "A4232 : Northbound : M4 J33 Capel Llanilltern to A48 Interchange : Roadworks : Road closed : Diversions in place : 07/12/26-10/12/26 2000-0600 :",
-      "description": "Description: A4232 : Northbound : M4 J33 Capel Llanilltern to A48 Interchange : Roadworks : Road closed : Diversions in place : 07/12/26-10/12/26 2000-0600 :, Start time: 07/12/2026 20:00 , End Date: 10/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 07/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596423"
     },
     {
       "title": "A483 : Both directions : Newtown to Welshpool : Road closed : Carriageway maintenance : Monday to Friday working : 19/11/26-18/12/26 2000-0600 : Diversions in place :",

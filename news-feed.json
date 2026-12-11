@@ -1,40 +1,47 @@
 {
-  "updated_at": "2026-12-10 23:27 UTC",
+  "updated_at": "2026-12-11 15:42 UTC",
   "events": [
     {
-      "title": "All-night trains and extra police as city prepares for Fury v Joshua superfight",
-      "description": "A crowd of more than 70,000 is expected for the heavyweight clash between the two Brits.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "title": "Man died after cherry-picker overturned and trapped him, inquest hears",
+      "description": "A coroner says he had \"sufficient reason to suspect Scott Sebury's death was due to violence\".",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgyev3ggro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 22:22:20 GMT"
+      "published": "Fri, 11 Dec 2026 11:20:51 GMT"
     },
     {
-      "title": "Baby girl's rare condition identified after she couldn't lift her head up",
+      "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
+      "description": "Where can you watch the fight, will the bars be open, and will there be trains?",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Fri, 11 Dec 2026 14:54:20 GMT"
+    },
+    {
+      "title": "Baby girl's rare condition spotted after she couldn't lift her head up",
       "description": "Gracie-Jo's mum says she has been showing signs of improvement, even giggling for the first time.",
       "url": "https://www.bbc.co.uk/news/articles/cqvg28ljg6njo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 22:25:24 GMT"
+      "published": "Fri, 11 Dec 2026 06:25:09 GMT"
     },
     {
-      "title": "Diamonds are forever... and so is Dame Shirley's love of Welsh choirs",
-      "description": "The event at the Principality Stadium on 9 May forms part of the Land of Song Festival.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9302n37j87o?at_medium=RSS&at_campaign=rss",
+      "title": "Councillor quits Restore a day after backing party",
+      "description": "Owain Clatworthy had publicly backed Restore after it emerged he had tried to defect to Reform UK.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeq4d39l9ddo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 18:02:05 GMT"
+      "published": "Fri, 11 Dec 2026 13:09:53 GMT"
     },
     {
-      "title": "Police contact with abuse victim before she suffered life-changing injuries to be investigated",
-      "description": "John Gizzi was jailed in November after subjecting his partner to \"appalling\" treatment.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y1zpd87xno?at_medium=RSS&at_campaign=rss",
+      "title": "What GWR renationalisation means for passengers",
+      "description": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 21:11:01 GMT"
+      "published": "Fri, 11 Dec 2026 06:20:05 GMT"
     },
     {
-      "title": "Councillor suspended for using racial slur in meeting",
-      "description": "Plaid Cymru's Michael Williams later said he had made \"a most regrettable error\" at the council meeting.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y49en7zq0xo?at_medium=RSS&at_campaign=rss",
+      "title": "'Courageous' boy, 8, has lunch with the Queen and decorates her Christmas tree",
+      "description": "Zak Mooney, 8, from Flintshire, was diagnosed with Duchenne Muscular Dystrophy when he was four.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1d76r6qyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 18:09:18 GMT"
+      "published": "Fri, 11 Dec 2026 10:37:08 GMT"
     },
     {
       "title": "£12m lotto winner furious with mum after winning ticket thrown in the bin",
@@ -44,11 +51,25 @@
       "published": "Thu, 10 Dec 2026 15:07:22 GMT"
     },
     {
+      "title": "Councillor suspended for using racial slur in meeting",
+      "description": "Plaid Cymru's Michael Williams later said he had made \"a most regrettable error\" at the council meeting.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y49en7zq0xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 10 Dec 2026 18:09:18 GMT"
+    },
+    {
       "title": "Bangor University to get £9m in emergency funding",
       "description": "It will receive the money from the Welsh government after concerns about its future.",
       "url": "https://www.bbc.co.uk/news/articles/ck205ypgqlv5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Thu, 10 Dec 2026 18:45:41 GMT"
+    },
+    {
+      "title": "Police contact with abuse victim before she suffered life-changing injuries to be investigated",
+      "description": "John Gizzi was jailed in November after subjecting his partner to \"appalling\" treatment.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y1zpd87xno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 10 Dec 2026 21:11:01 GMT"
     },
     {
       "title": "Crew member fell asleep on watch before ship ran aground, report finds",
@@ -58,32 +79,11 @@
       "published": "Thu, 10 Dec 2026 13:29:28 GMT"
     },
     {
-      "title": "Concert venue expected to stay shut until 2028",
-      "description": "St David's Hall was closed in September 2023 after reinforced autoclaved aerated concrete (Raac) was found.",
-      "url": "https://www.bbc.co.uk/news/articles/ck62p187n93no?at_medium=RSS&at_campaign=rss",
+      "title": "Diamonds are forever... and so is Dame Shirley's love of Welsh choirs",
+      "description": "The event at the Principality Stadium on 9 May forms part of the Land of Song Festival.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9302n37j87o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 17:22:49 GMT"
-    },
-    {
-      "title": "Minister says wife's £2m stake in tech firm given NHS deal was declared correctly",
-      "description": "Stephen Kinnock says he properly declared £2m in shares his wife reportedly owns.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 11:26:41 GMT"
-    },
-    {
-      "title": "My career as a pilot ended after my spine exploded in a motorbike crash",
-      "description": "Emily Hardman says she \"nearly died\" on a mountain pass crash that killed another motorcyclist.",
-      "url": "https://www.bbc.co.uk/news/articles/cmqx5ppz95y4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 06:13:04 GMT"
-    },
-    {
-      "title": "Fury v Joshua road closures and travel advice ahead of Cardiff fight",
-      "description": "Travel advice for fans travelling to Cardiff for the Fury v Joshua fight on Saturday 12 December.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rk7dq28nro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 06:19:32 GMT"
+      "published": "Thu, 10 Dec 2026 18:02:05 GMT"
     },
     {
       "title": "Tiny footprints lead to new nests of the elusive dormouse",
@@ -205,81 +205,81 @@
       "published": "Tue, 08 Dec 2026 00:01:00 GMT"
     },
     {
-      "title": "Wales wing Adams in Six Nations fitness race",
-      "description": "Josh Adams to be out for Cardiff until January after suffering an Achilles injury - and faces a fitness race for the Six Nations.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrg8zj209po?at_medium=RSS&at_campaign=rss",
+      "title": "When the world stopped for Cardiff's first Battle of Britain",
+      "description": "Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 16:57:38 GMT"
+      "published": "Fri, 11 Dec 2026 08:47:39 GMT"
     },
     {
-      "title": "Williams and O'Leary depart as Swansea name staff",
-      "description": "Freyr Alexandersson says Ashley Williams has opted to leave as part of a coaching reshuffle which sees three new faces arrive at Swansea City.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gny8nywdro?at_medium=RSS&at_campaign=rss",
+      "title": "Hundreds of head-injury claims thrown out of landmark rugby case",
+      "description": "More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case.",
+      "url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 18:01:54 GMT"
+      "published": "Fri, 11 Dec 2026 12:58:42 GMT"
     },
     {
-      "title": "Rees-Zammit ruled out but should be fit for Six Nations",
-      "description": "Wales wing Louis Rees-Zammit should be fit for the Six Nations but is unlikely to play for Bristol before then with a knee injury.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqe87kz0xdego?at_medium=RSS&at_campaign=rss",
+      "title": "Alexandersson tells Swans to work for their dreams",
+      "description": "History suggests Swansea City are well-placed in the Championship, but Freyr Alexandersson says his team must work to achieve their dream.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9zr5xyjg6edo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 15:31:44 GMT"
+      "published": "Fri, 11 Dec 2026 13:07:34 GMT"
     },
     {
-      "title": "Moylan's value can keep rising for Cardiff",
-      "description": "Boss Brian Barry-Murphy says in-form Jack Moylan will be \"worth a lot more\" to Cardiff City if he stays at the club and continues his development amid potential interest from other clubs.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwdr14k1m05mo?at_medium=RSS&at_campaign=rss",
+      "title": "Cardiff ready to welcome heavyweights to Arms Park",
+      "description": "Cardiff welcome Champions Cup rugby back to the Arms Park with an Anglo-Welsh fixture against Bath.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvg2j36y62ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 17:37:21 GMT"
+      "published": "Fri, 11 Dec 2026 13:06:29 GMT"
     },
     {
-      "title": "Ospreys coaches 100% the right people - boss Jones",
-      "description": "Ospreys head coach Mark Jones says his coaching staff are \"100% the right group\" to take the region forward.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3kgd0exqn8no?at_medium=RSS&at_campaign=rss",
+      "title": "Does the Challenge Cup give Welsh trio a better shot?",
+      "description": "Dragons, Ospreys and Scarlets can take a step towards the knockout stages of the Challenge Cup after winning their opening fixtures.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6ge3vgjl2nno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 16:47:28 GMT"
+      "published": "Fri, 11 Dec 2026 12:00:10 GMT"
     },
     {
-      "title": "Swans boss aims to stop injury trend as Fulton out",
-      "description": "Freyr Alexandersson says Swansea City must \"stop this trend\" of muscle injuries after midfielder Jay Fulton is ruled out for up to a month with a calf problem.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq5v1w67jqyo?at_medium=RSS&at_campaign=rss",
+      "title": "Fury v Joshua - Cardiff's big fight-night history",
+      "description": "Tyson Fury v Anthony Joshua is not the first huge fight night in Cardiff - the Welsh capital can boast more than a century of big boxing events",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 15:39:34 GMT"
+      "published": "Fri, 11 Dec 2026 04:10:44 GMT"
     },
     {
-      "title": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
-      "description": "A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss",
+      "title": "Meet the Welsh quartet vying for darting glory",
+      "description": "BBC Sport Wales looks at the Welsh contenders at Alexandra Palace as the 2027 World Darts Championship set to get under way on 11 December.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y18583v0xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 19:00:21 GMT"
+      "published": "Fri, 11 Dec 2026 04:12:27 GMT"
     },
     {
-      "title": "Prifysgol Bangor i dderbyn £9m o gyllid argyfwng gan y llywodraeth",
-      "description": "Prifysgol Bangor yn derbyn £9m o gyllid brys gan Lywodraeth Cymru yn sgil pryderon am ddyfodol y sefydliad.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cjn509k09ldxo?at_medium=RSS&at_campaign=rss",
+      "title": "Dyn o Bontypridd wedi marw ar ôl cael ei ddal dan beiriant",
+      "description": "Mae dyn 38 oed o Bontypridd wedi marw ar ôl cael ei ddal dan beiriant codi (cherry picker) a drodd drosodd, yn ôl cwest.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ck8792vrrqevo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 18:13:38 GMT"
+      "published": "Fri, 11 Dec 2026 10:54:15 GMT"
     },
     {
-      "title": "Gwahardd cynghorydd Plaid Cymru am ddefnyddio gair hiliol",
-      "description": "Cynghorydd yn cael ei wahardd dros dro gan Blaid Cymru am ddefnyddio gair hiliol sarhaus.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cm9q82x9w043o?at_medium=RSS&at_campaign=rss",
+      "title": "Ailddechrau gwaith ar westy yn Abersoch sy'n hollti barn",
+      "description": "Mae'r gwaith adeiladu wedi ailddechrau ar westy yn Abersoch sy'n rhannu'r farn ymhlith pobl leol.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c65y1e7jrnlno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 15:45:10 GMT"
+      "published": "Fri, 11 Dec 2026 05:57:59 GMT"
     },
     {
-      "title": "Ymgyrchwyr wedi'u 'llorio' wrth i'r llywodraeth ganiatáu ymestyn Chwarel Dinbych",
-      "description": "Ymgyrchwyr yn Ninbych yn dweud bod Llywodraeth Plaid Cymru'n \"colli hygrededd\", yn sgil penderfyniad i ymestyn chwarel.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cw98726zeev8o?at_medium=RSS&at_campaign=rss",
+      "title": "'Pryder a siom fawr' am fwriad i dorri cyllideb Comisiynydd y Gymraeg 5%",
+      "description": "Mae Dirprwy Gomisiynydd y Gymraeg yn gofyn i Lywodraeth Cymru ailystyried y gostyngiad i'w cyllideb.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6n83k0kld5lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 21:36:51 GMT"
+      "published": "Fri, 11 Dec 2026 05:57:21 GMT"
     },
     {
-      "title": "Canolfan ddata Caernarfon: Cwmni'n tynnu cais dadleuol yn ôl",
-      "description": "Mae'r ymgeisydd wedi tynnu cais yn ôl ar gyfer codi adeilad canolfan ddata newydd yng Nghaernarfon.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ck87923dj4e3o?at_medium=RSS&at_campaign=rss",
+      "title": "Cyfle i brynu eitemau sy'n rhan o hanes Ysgol Glanaethwy",
+      "description": "Ysgol Glanaethwy yn agor ei drysau ac yn gwerthu cannoedd o eitemau sydd wedi bod yn rhan bwysig o'i hanes.",
+      "url": "https://www.bbc.co.uk/cymrufyw/fideo/c59vw2wm0n2po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 10 Dec 2026 22:14:44 GMT"
+      "published": "Fri, 11 Dec 2026 15:04:49 GMT"
     }
   ]
 }

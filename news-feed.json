@@ -1,12 +1,26 @@
 {
-  "updated_at": "2026-12-16 21:25 UTC",
+  "updated_at": "2026-12-17 06:31 UTC",
   "events": [
     {
-      "title": "Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd",
-      "description": "Welsh Labour's leader said his party's agreement with the government would put \"money in people's pockets\".",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr184zpe7no?at_medium=RSS&at_campaign=rss",
+      "title": "Tax rules for holiday homes in Wales to be relaxed",
+      "description": "Threshold for self-catering properties to pay for business rates, rather than council tax, is cut.",
+      "url": "https://www.bbc.co.uk/news/articles/c5pv9ge3lkm8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 15:43:35 GMT"
+      "published": "Thu, 17 Dec 2026 06:12:29 GMT"
+    },
+    {
+      "title": "'Huge shock' for actress after finding out her dad wasn't her biological father",
+      "description": "Ceri Bostock was told that her parents had turned to a sperm donor in order to conceive.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2547y4nnjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 17 Dec 2026 06:29:02 GMT"
+    },
+    {
+      "title": "Evans named BBC Wales Sports Personality of the Year 2026",
+      "description": "World rally champion Elfyn Evans is the BBC Cymru Wales Sports Personality of the Year for 2026 after a stellar year of competition.",
+      "url": "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 17 Dec 2026 06:00:20 GMT"
     },
     {
       "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
@@ -16,18 +30,25 @@
       "published": "Wed, 16 Dec 2026 15:33:19 GMT"
     },
     {
-      "title": "Tax rules for holiday homes in Wales to be relaxed",
-      "description": "Threshold for self-catering properties to pay for business rates, rather than council tax, is cut.",
-      "url": "https://www.bbc.co.uk/news/articles/c5pv9ge3lkm8o?at_medium=RSS&at_campaign=rss",
+      "title": "Plaid Cymru agrees £200m deal with Labour to get Welsh budget through Senedd",
+      "description": "Welsh Labour's leader said his party's agreement with the government would put \"money in people's pockets\".",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr184zpe7no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 15:42:42 GMT"
+      "published": "Wed, 16 Dec 2026 15:43:35 GMT"
     },
     {
-      "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
-      "description": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
+      "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+      "description": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+      "url": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 06:14:06 GMT"
+      "published": "Wed, 16 Dec 2026 23:02:07 GMT"
+    },
+    {
+      "title": "Stabbed teen 'lucky he didn't die and budget deal reached",
+      "description": "A review of the front page stories from the daily and weekly newspapers in Wales.",
+      "url": "https://www.bbc.co.uk/news/articles/c90k66j5vppyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Wed, 16 Dec 2026 23:05:14 GMT"
     },
     {
       "title": "Inquest into rail workers' deaths set to reach conclusion next year",
@@ -37,18 +58,11 @@
       "published": "Wed, 16 Dec 2026 17:27:14 GMT"
     },
     {
-      "title": "Chapel with links to UK's only Welsh prime minister could be converted into home",
-      "description": "Capel Berea had a \"strong\" connection with David Lloyd-George, whose uncle was a minister there.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe89rvg1r5eo?at_medium=RSS&at_campaign=rss",
+      "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
+      "description": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 09:42:20 GMT"
-    },
-    {
-      "title": "Harry Potter coins released by Royal Mint ahead of new TV series",
-      "description": "The Royal Mint set is inspired by the upcoming HBO Harry Potter series, which airs on Christmas Day.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0jx0nd63y2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 06:32:19 GMT"
+      "published": "Wed, 16 Dec 2026 06:14:06 GMT"
     },
     {
       "title": "Welsh education minister broke Senedd rules after sharing email password",
@@ -58,32 +72,18 @@
       "published": "Wed, 16 Dec 2026 10:03:55 GMT"
     },
     {
+      "title": "Harry Potter coins released by Royal Mint ahead of new TV series",
+      "description": "The Royal Mint set is inspired by the upcoming HBO Harry Potter series, which airs on Christmas Day.",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jx0nd63y2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Wed, 16 Dec 2026 06:32:19 GMT"
+    },
+    {
       "title": "Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found",
       "description": "Thomas John Jones sold thousands of puppies to people including rugby player Tom Curry.",
       "url": "https://www.bbc.co.uk/news/articles/c9x2e8gelkylo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Wed, 16 Dec 2026 14:30:48 GMT"
-    },
-    {
-      "title": "Mother and daughter killed when trailer fell on car",
-      "description": "An inquest hears a man driving at \"excessive\" speed hit an HGV, leading to the fatal crash.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrx88rjzko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 12:17:17 GMT"
-    },
-    {
-      "title": "Kayaker who drowned in lake was over drink-drive limit, inquest hears",
-      "description": "Nathan Jones had been using an inflatable kayak on Llyn Geirionydd when he went missing in July, an inquest hears.",
-      "url": "https://www.bbc.co.uk/news/articles/crd61d2j7dxlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Tue, 15 Dec 2026 18:58:19 GMT"
-    },
-    {
-      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-      "description": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Tue, 15 Dec 2026 22:00:03 GMT"
     },
     {
       "title": "Donkey twins born on farm in 'one in 10,000' Christmas miracle",
@@ -156,6 +156,13 @@
       "published": "Mon, 14 Dec 2026 06:00:00 GMT"
     },
     {
+      "title": "Dragons aim to secure new deal for Wales lock Carter",
+      "description": "Dragons head coach Filo Tiatia says his side are working to hard to keep Wales lock Ben Carter.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c90k60m5165zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 17 Dec 2026 04:19:06 GMT"
+    },
+    {
       "title": "Welsh teams 'not a serious option' to join Prem",
       "description": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
@@ -163,18 +170,18 @@
       "published": "Wed, 16 Dec 2026 18:28:51 GMT"
     },
     {
+      "title": "'Pumped' Owen reaches Worlds second round",
+      "description": "Welshman Owen is fighting for his full playing privileges and says he's \"pumped up\" to try and keep his card as he progresses at the World Darts Championship.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Wed, 16 Dec 2026 23:22:16 GMT"
+    },
+    {
       "title": "New Cardiff deal as Thomas targets Wales recall",
       "description": "Cardiff centre Ben Thomas signs a new contract as he targets a Wales recall.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy4dyw15zwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Wed, 16 Dec 2026 19:30:11 GMT"
-    },
-    {
-      "title": "'Pumped' Owen reaches Worlds second round",
-      "description": "Welshman Owen is fighting for his full playing privileges and says he's \"pumped up\" to try and keep his card as he progresses at the World Darts Championship.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 17:06:55 GMT"
     },
     {
       "title": "Inside Dragons: Welsh rugby's great contradiction",
@@ -191,18 +198,25 @@
       "published": "Wed, 16 Dec 2026 15:42:36 GMT"
     },
     {
-      "title": "Tribe called up as McKinney ruled out of England tour",
-      "description": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
+      "title": "Diwrnod mewn uned gofal newydd sy'n disgwyl bod yn 'brysurach nag erioed'",
+      "description": "Aeth BBC Cymru i ganolfan newydd ble mae staff yn disgwyl bod yn \"brysurach nag erioed\" y gaeaf hwn, i siarad gyda chleifion.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cme3dpp37yd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 15:26:19 GMT"
+      "published": "Thu, 17 Dec 2026 05:58:18 GMT"
     },
     {
-      "title": "Swansea City stronger after Matos exit - Gorringe",
-      "description": "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
+      "title": "Elfyn Evans yw Personoliaeth Chwaraeon y Flwyddyn BBC Cymru 2026",
+      "description": "Elfyn Evans yw enillydd Personoliaeth Chwaraeon y Flwyddyn BBC Cymru ar gyfer 2026.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6y973wlngwno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Tue, 15 Dec 2026 21:57:54 GMT"
+      "published": "Thu, 17 Dec 2026 06:00:05 GMT"
+    },
+    {
+      "title": "Datgelu cysylltiad Keith Richards o'r Rolling Stones ac Ann Clwyd mewn dogfennau",
+      "description": "Beth sy'n cysylltu ffacs gan Keith Richards, gitarydd y Rolling Stones, ac Ann Clwyd, yr ymgyrchydd hawliau dynol a chyn-AS Cwm Cynon?",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c58j4zd8zxg7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 17 Dec 2026 06:00:09 GMT"
     },
     {
       "title": "Plaid Cymru yn dod i gytundeb â Llafur ar gyllideb",
@@ -210,27 +224,6 @@
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cmkgv7494np7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Wed, 16 Dec 2026 13:03:18 GMT"
-    },
-    {
-      "title": "Wythnos olaf Ysgol Baladeulyn: 'Balchder, tristwch a bwlch anferth'",
-      "description": "Mae 150 mlynedd o addysg yn dod i ben yn Ysgol Baladeulyn, Nantlle, ac mae'r gymuned wedi bod yno yn hel atgofion.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cr7820le6lx9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 07:00:54 GMT"
-    },
-    {
-      "title": "Myfyrwyr a staff Prifysgol Bangor yn protestio yn erbyn cynllun arbedion",
-      "description": "Mae undeb yr UCU yn dweud y gallai'r cynllun arwain at golli hyd at 150 o swyddi, er bod y brifysgol wedi derbyn £9m o gyllid brys gan Medr.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6j9mk930vnzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 20:32:42 GMT"
-    },
-    {
-      "title": "'Na i byth faddau' wedi sgil-effaith pigiad atal cenhedlu, medd dynes o Wynedd",
-      "description": "Mae dynes o Wynedd, a ddatblygodd diwmor ar yr ymennydd flynyddoedd ar ôl cael pigiadau atal cenhedlu, ymhlith cannoedd o ferched sydd wedi cysylltu â chyfreithwyr ynglŷn â'u pryderon.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cmwy0vjn707vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Wed, 16 Dec 2026 06:02:24 GMT"
     }
   ]
 }

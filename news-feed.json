@@ -1,19 +1,26 @@
 {
-  "updated_at": "2026-12-18 05:51 UTC",
+  "updated_at": "2026-12-18 13:16 UTC",
   "events": [
     {
-      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "title": "Jade's Law to strip killers' parental rights from behind bars",
+      "description": "Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.",
+      "url": "https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Fri, 18 Dec 2026 11:00:29 GMT"
+    },
+    {
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
       "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
       "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 22:52:38 GMT"
+      "published": "Fri, 18 Dec 2026 06:03:26 GMT"
     },
     {
-      "title": "Loan shark postmaster found with gun, knives, £37k cash and gold bars jailed",
-      "description": "Jonathan Barry is jailed after threatening to ruin victims' careers and pass debts to their children.",
-      "url": "https://www.bbc.co.uk/news/articles/cr9300kjzlqvo?at_medium=RSS&at_campaign=rss",
+      "title": "Our restaurant had 100 no-shows or cancellations in one week at the busiest time of year",
+      "description": "One restaurant owner says 40 cancellations in one day cost his business between £2,000 and £3,000.",
+      "url": "https://www.bbc.co.uk/news/articles/ckzd9zqz575vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 21:06:24 GMT"
+      "published": "Fri, 18 Dec 2026 06:12:14 GMT"
     },
     {
       "title": "Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James",
@@ -23,11 +30,18 @@
       "published": "Thu, 17 Dec 2026 18:31:52 GMT"
     },
     {
-      "title": "Our restaurant had 100 no-shows or cancellations in one week at the busiest time of year",
-      "description": "One restaurant owner says 40 cancellations in one day cost his business between £2,000 and £3,000.",
-      "url": "https://www.bbc.co.uk/news/articles/ckzd9zqz575vo?at_medium=RSS&at_campaign=rss",
+      "title": "Derek Brockway bids farewell after nearly 30 years presenting Wales' weather",
+      "description": "During his 30-year career, BBC's Derek walked Wales' coast and even a short stint as first minister.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrmg0g40z9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 22:53:50 GMT"
+      "published": "Fri, 18 Dec 2026 06:25:11 GMT"
+    },
+    {
+      "title": "Loan shark postmaster found with gun, knives, £37k cash and gold bars jailed",
+      "description": "Jonathan Barry is jailed after threatening to ruin victims' careers and pass debts to their children.",
+      "url": "https://www.bbc.co.uk/news/articles/cr9300kjzlqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 17 Dec 2026 21:06:24 GMT"
     },
     {
       "title": "Burnham's 10-year plan is deeply underwhelming, Welsh first minister says",
@@ -37,13 +51,6 @@
       "published": "Thu, 17 Dec 2026 18:09:43 GMT"
     },
     {
-      "title": "Former detective jailed for upskirting girl, 12, and trying to cover it up",
-      "description": "Det Con Lee Harshey-Jones used his phone to film beneath the clothing of a 12-year-old girl.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyjj6gr062o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 15:40:04 GMT"
-    },
-    {
       "title": "'It's not what Banksy would want' - Shop owner 'not trying to make fast buck' from artwork",
       "description": "Masood Shafi's Power Up shop has had people visiting from all over to see Banksy's latest artwork.",
       "url": "https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&at_campaign=rss",
@@ -51,11 +58,11 @@
       "published": "Thu, 17 Dec 2026 17:45:54 GMT"
     },
     {
-      "title": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
-      "description": "Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.",
-      "url": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
+      "title": "Former detective jailed for upskirting girl, 12, and trying to cover it up",
+      "description": "Det Con Lee Harshey-Jones used his phone to film beneath the clothing of a 12-year-old girl.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyjj6gr062o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 16:05:04 GMT"
+      "published": "Thu, 17 Dec 2026 15:40:04 GMT"
     },
     {
       "title": "Upskirting police officer jailed and failings over boy who died after GP visit",
@@ -65,25 +72,18 @@
       "published": "Thu, 17 Dec 2026 22:33:44 GMT"
     },
     {
+      "title": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
+      "description": "Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.",
+      "url": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 17 Dec 2026 16:05:04 GMT"
+    },
+    {
       "title": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
       "description": "The Constitutions of Free-Masons is one of the earliest books published about Freemasonry.",
       "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Thu, 17 Dec 2026 11:54:10 GMT"
-    },
-    {
-      "title": "Former Welsh first minister Eluned Morgan to return to House of Lords",
-      "description": "Morgan lost her seat in May's Senedd election when Plaid Cymru ended Labour's long spell in government.",
-      "url": "https://www.bbc.co.uk/news/articles/cry4990q0qn4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 18:04:21 GMT"
-    },
-    {
-      "title": "Mammoth actress' 'shock' at discovering dad not biological father",
-      "description": "Ceri Bostock was told that her parents had turned to a sperm donor in order to conceive.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2547y4nnjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 06:29:02 GMT"
     },
     {
       "title": "The dads trading school-run hair nightmares for lessons in plaits",
@@ -163,6 +163,20 @@
       "published": "Mon, 14 Dec 2026 06:00:00 GMT"
     },
     {
+      "title": "Dragons aim to end Cardiff's decade of dominance",
+      "description": "The most one-sided rivalry currently in Welsh professional rugby continues this weekend when Cardiff host Dragons.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Fri, 18 Dec 2026 12:02:25 GMT"
+    },
+    {
+      "title": "Wales back row Basham signs new Cardiff deal",
+      "description": "Wales back row Taine Basham signs a new contract to extend his stay with Cardiff Rugby.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9dd9vv15eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Fri, 18 Dec 2026 13:01:18 GMT"
+    },
+    {
       "title": "Third seed Price knocked out of World Championship",
       "description": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
       "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
@@ -184,13 +198,6 @@
       "published": "Fri, 18 Dec 2026 04:21:36 GMT"
     },
     {
-      "title": "Evans named BBC Wales Sports Personality of the Year 2026",
-      "description": "World rally champion Elfyn Evans is the BBC Cymru Wales Sports Personality of the Year for 2026 after a stellar year of competition.",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 06:00:20 GMT"
-    },
-    {
       "title": "Chambers has surgery as Lawlor and Davies return",
       "description": "Cardiff City club captain Calum Chambers is facing months out after having knee surgery - but Dylan Lawlor returns to training.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwvg22dyn70jo?at_medium=RSS&at_campaign=rss",
@@ -198,46 +205,39 @@
       "published": "Thu, 17 Dec 2026 11:17:14 GMT"
     },
     {
-      "title": "Moore not concerned by Wrexham goal drought",
-      "description": "Wrexham striker Kieffer Moore says he is not overly concerned by his recent lack of goals and insists he will continue working hard for the team.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjvg22q3g543o?at_medium=RSS&at_campaign=rss",
+      "title": "Who is England's new batter Asa Tribe?",
+      "description": "Asa Tribe is the first Glamorgan player since Simon Jones in 2005 to win an England Test cap.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 15:29:02 GMT"
+      "published": "Thu, 17 Dec 2026 10:50:41 GMT"
     },
     {
-      "title": "Scarlets add Wales stars for 'massive' Munster game",
-      "description": "Scarlets director of rugby Nigel Davies says Friday night's United Rugby Championship trip to face Munster is massive for their season's ambitions.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck0ev04439g1o?at_medium=RSS&at_campaign=rss",
+      "title": "Gwahardd cadachau gwlyb plastig yng Nghymru ond dim modd gorfodi eto",
+      "description": "Gwahardd cadachau gwlyb sy'n cynnwys plastig yng Nghymru ond dim modd gorfodi'r gwaharddiad yn llawn yn syth.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/crq5vvjzy75po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 14:00:26 GMT"
+      "published": "Fri, 18 Dec 2026 05:59:38 GMT"
     },
     {
-      "title": "'Dim ymgysylltu o gwbl' am gynllun 10 mlynedd Burnham - Rhun ap Iorwerth",
-      "description": "Nid yw Llywodraeth y DU wedi trafod y cynllun 10 mlynedd \"o gwbl\" â Llywodraeth Cymru, meddai Rhun ap Iorwerth.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cve8770l98zjo?at_medium=RSS&at_campaign=rss",
+      "title": "Chwaraewyr rygbi ifanc 'hyfryd' yn dod â 'llawenydd' i gartref gofal",
+      "description": "Mae chwaraewyr ifanc o Glwb Rygbi Aberdâr wedi bod yn dosbarthu anrhegion ar draws y dref er mwyn ceisio \"lledaenu llawenydd\".",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cmy5x6vqgl3lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 17:10:22 GMT"
+      "published": "Fri, 18 Dec 2026 06:00:35 GMT"
     },
     {
-      "title": "Carcharu cyn-dditectif am dynnu lluniau o dan sgert merch 12 oed",
-      "description": "Mae cyn-dditectif a oedd yn gweithio i Heddlu'r Gogledd wedi cael ei garcharu am dynnu lluniau o dan ddillad plentyn heb ganiatâd.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cqglrrnew6d3o?at_medium=RSS&at_campaign=rss",
+      "title": "'Teimlad hapus a chynnes dod nôl adra i Gymru i wneud fy ffilm gyntaf'",
+      "description": "Mae Eira Wyn Jones wedi ennill gwobr am ei gwaith fel cyfarwyddwr ffotograffiaeth ar y ffilm Effi o Blaenau.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cq0l3dnn1n4ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 17:06:12 GMT"
+      "published": "Fri, 18 Dec 2026 07:05:16 GMT"
     },
     {
-      "title": "Canslo pob gwasanaeth trên ar linell y gogledd oherwydd llyncdwll",
-      "description": "Mae pob gwasanaeth trên rhwng Caergybi a Chyffordd Llandudno wedi'i ganslo oherwydd llyncdwll ym Mhenmaenmawr.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cm2kllv13g3do?at_medium=RSS&at_campaign=rss",
+      "title": "Georgia Griffiths: 'Rhannu tamaid bach o Gymru gyda'r byd'",
+      "description": "Y bardd Georgia Griffiths o Ferthyr sy'n rhannu ei hangerdd am Gymru wedi iddi ennill Pencampwriaeth Barddoniaeth Slam Ewrop 2026.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c67922p97p5lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 09:30:53 GMT"
-    },
-    {
-      "title": "'Mae bywyd yn fyr': Diagnosis o ganser yn arwain dyn i hwylio'r Iwerydd",
-      "description": "Chwe mis wedi gorffen cemotherapi mi gychwynodd Luke Rossiter ar un o heriau mwyaf ei fywyd, sef hwylio'r Iwerydd ar ei ben ei hun.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cqwy0766dwwro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 17:03:48 GMT"
+      "published": "Fri, 18 Dec 2026 12:12:35 GMT"
     }
   ]
 }

@@ -1,21 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:17:04.258930+00:00",
+  "updated_at": "2026-12-18T08:32:06.638965+00:00",
   "source": "Traffic Wales",
-  "items": [
-    {
-      "title": "M4 : Eastbound : J38 Margam : Cyclic maintenance : Entry slip road closed : Diversions in place : 13/12/26-18/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J38 Margam : Cyclic maintenance : Entry slip road closed : Diversions in place : 13/12/26-18/12/26 2000-0600 :, Start time: 13/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 13/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596594"
-    },
-    {
-      "title": "M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :",
-      "description": "Description: M4 : Eastbound : J38 Margam to J37 Pyle : Surveys : Road closed : Diversions in place : 16/12/26-18/12/26 2000-0600 :, Start time: 16/12/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 16/12/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/596595"
-    },
-    {
-      "title": "A483 : Both directions : Newtown to Welshpool : Road closed : Carriageway maintenance : Monday to Friday working : 19/11/26-18/12/26 2000-0600 : Diversions in place :",
-      "description": "Description: A483 : Both directions : Newtown to Welshpool : Road closed : Carriageway maintenance : Monday to Friday working : 19/11/26-18/12/26 2000-0600 : Diversions in place :, Start time: 19/11/2026 20:00 , End Date: 18/12/2026 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 19/11/2026 20:00",
-      "url": "https://traffic.wales/road-traffic-alerts/595835"
-    }
-  ]
+  "items": []
 }

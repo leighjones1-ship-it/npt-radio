@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 12:48 UTC",
+  "updated_at": "2026-12-20 21:53 UTC",
   "events": [
     {
       "title": "Doctors could have saved my husband's life - but they let him die",
@@ -16,11 +16,11 @@
       "published": "Sun, 20 Dec 2026 08:49:42 GMT"
     },
     {
-      "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-      "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
+      "title": "Two women arrested on suspicion of murder after 60-year-old woman dies",
+      "description": "Police said officers were called to reports of an assault in Conwy in the early hours of Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/c3grrjwggg81o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sun, 20 Dec 2026 08:52:15 GMT"
+      "published": "Sun, 20 Dec 2026 13:29:00 GMT"
     },
     {
       "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
@@ -37,18 +37,32 @@
       "published": "Sat, 19 Dec 2026 19:17:14 GMT"
     },
     {
+      "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
+      "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 20 Dec 2026 08:52:15 GMT"
+    },
+    {
+      "title": "Town has not reaped benefits of Unesco World Heritage status, says councillor",
+      "description": "Blaenavon has failed to reap the benefits of its international status, a local councillor has said.",
+      "url": "https://www.bbc.co.uk/news/articles/cqr7gg0g4yg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 20 Dec 2026 17:35:38 GMT"
+    },
+    {
       "title": "Travel disruption expected as millions make their Christmas journeys",
       "description": "Disruption is expected for roads, rail, buses and ferries as people travel for Christmas.",
       "url": "https://www.bbc.co.uk/news/articles/cwx2ee0krpgyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sun, 20 Dec 2026 07:34:41 GMT"
+      "published": "Sun, 20 Dec 2026 17:12:21 GMT"
     },
     {
-      "title": "Woman who 'couldn't deal with giant spider' called 999",
-      "description": "North Wales Police shared the call on social media, as part of the Make the Right Call campaign.",
-      "url": "https://www.bbc.co.uk/news/articles/cm36g6n5e0e8o?at_medium=RSS&at_campaign=rss",
+      "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+      "description": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 18 Dec 2026 17:33:37 GMT"
+      "published": "Sun, 20 Dec 2026 12:29:35 GMT"
     },
     {
       "title": "Our restaurant had 100 no-shows or cancellations in one week at the busiest time of year",
@@ -58,32 +72,18 @@
       "published": "Fri, 18 Dec 2026 06:12:14 GMT"
     },
     {
+      "title": "Woman who 'couldn't deal with giant spider' called 999",
+      "description": "North Wales Police shared the call on social media, as part of the Make the Right Call campaign.",
+      "url": "https://www.bbc.co.uk/news/articles/cm36g6n5e0e8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Fri, 18 Dec 2026 17:33:37 GMT"
+    },
+    {
       "title": "Illegal waste from Andy Burnham's constituency to be sent to Welsh landfill",
       "description": "Hafod tip in Wrexham is receiving waste from the 18,000 tonne-site in Bickershaw, Makerfield.",
       "url": "https://www.bbc.co.uk/news/articles/ck4gn13qq48jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sat, 19 Dec 2026 13:34:07 GMT"
-    },
-    {
-      "title": "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
-      "description": "Harrison Angell-Chapman suffered multiple cardiac arrests days after going to his GP.",
-      "url": "https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 07:14:08 GMT"
-    },
-    {
-      "title": "The moment Derek Brockway says his final farewell to viewers",
-      "description": "Derek Brockway's weather forecasts have become a fixture on BBC Wales since September 1997.",
-      "url": "https://www.bbc.co.uk/news/videos/cmvg2g9y41q2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 18 Dec 2026 20:47:44 GMT"
-    },
-    {
-      "title": "When you hit pause on Grand Theft Auto 6 you hear our music",
-      "description": "Electronic duo Overmono contributed more than 50 songs for the record-breaking videogame.",
-      "url": "https://www.bbc.co.uk/news/articles/c539gd1rwjveo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 07:32:54 GMT"
     },
     {
       "title": "Derek Brockway bids farewell after nearly 30 years presenting Wales' weather",
@@ -100,20 +100,6 @@
       "published": "Fri, 18 Dec 2026 13:59:57 GMT"
     },
     {
-      "title": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
-      "description": "The Constitutions of Free-Masons is one of the earliest books published about Freemasonry.",
-      "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 11:54:10 GMT"
-    },
-    {
-      "title": "The dads trading school-run hair nightmares for lessons in plaits",
-      "description": "The Dad Do Club was created to help men learn how do to their daughters hair.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 17 Dec 2026 14:07:02 GMT"
-    },
-    {
       "title": "Donkey twins born on farm in 'one in 10,000' Christmas miracle",
       "description": "Farmer Neil had no idea that Annabelle was pregnant until he saw \"two sets of eyes shining back\" at him.",
       "url": "https://www.bbc.co.uk/news/articles/cm36gl35kk98o?at_medium=RSS&at_campaign=rss",
@@ -121,11 +107,18 @@
       "published": "Tue, 15 Dec 2026 06:11:27 GMT"
     },
     {
-      "title": "Spaniel who fell 300ft off a cliff and trapped for 10 hours with broken bones rescued",
-      "description": "Luna broke her pelvis and leg, and spent 10 hours trapped on a beach before volunteers came to the rescue.",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745xr4vj5o?at_medium=RSS&at_campaign=rss",
+      "title": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
+      "description": "The Constitutions of Free-Masons is one of the earliest books published about Freemasonry.",
+      "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Mon, 14 Dec 2026 09:10:58 GMT"
+      "published": "Thu, 17 Dec 2026 11:54:10 GMT"
+    },
+    {
+      "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
+      "description": "It is the first time two sightings have been reported there within a week, a wildlife charity says.",
+      "url": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Mon, 14 Dec 2026 20:21:18 GMT"
     },
     {
       "title": "Can one man's dream transform Welsh theatre?",
@@ -135,11 +128,11 @@
       "published": "Mon, 14 Dec 2026 06:00:00 GMT"
     },
     {
-      "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
-      "description": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for Wales.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
+      "title": "Thunder beat Lightning with last kick of Welsh derby",
+      "description": "Amy Williams is the last-kick hero as Brython Thunder beat Gwalia Lightning at Rodney Parade in Celtic Challenge.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckx22npjwen7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sun, 20 Dec 2026 12:29:35 GMT"
+      "published": "Sun, 20 Dec 2026 18:17:50 GMT"
     },
     {
       "title": "Reynolds chat inspires Kabore's first Wrexham goal",
@@ -149,6 +142,20 @@
       "published": "Sun, 20 Dec 2026 04:40:20 GMT"
     },
     {
+      "title": "Gwalia beat Arsenal U21s to make Plate quarters",
+      "description": "Youthful Gwalia United into the quarter-finals of the FA Women's National League Plate after beating Arsenal Under-21s.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx6y3zlpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 20 Dec 2026 20:07:54 GMT"
+    },
+    {
+      "title": "Has Glamorgan's Tribe created selection decision?",
+      "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 20 Dec 2026 15:04:09 GMT"
+    },
+    {
       "title": "Wales flanker Botham faces Six Nations fitness race",
       "description": "Wales and Cardiff flanker James Botham faces a race to be fit for the start of next year's Six Nations.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
@@ -156,35 +163,14 @@
       "published": "Sat, 19 Dec 2026 18:30:46 GMT"
     },
     {
-      "title": "Ex-Bluebird Williams taking Welsh rugby by storm",
-      "description": "The Celtic Challenge Welsh derby is another chance for Brython Thunder's Amy Williams to show why she has been tipped as a Lions wildcard.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjzx9lq3v3e1o?at_medium=RSS&at_campaign=rss",
+      "title": "Jameson fires Stars to shock OT win over Devils",
+      "description": "Elite League bottom club Dundee Stars stun Cardiff Devils thanks to Keaton Jameson's goal in overtime.",
+      "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/cr3wgw95n6q3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sun, 20 Dec 2026 04:17:02 GMT"
+      "published": "Sun, 20 Dec 2026 20:14:55 GMT"
     },
     {
-      "title": "Swans boss respects fans' reaction to Preston draw",
-      "description": "Freyr Alexandersson says he respects fans' opinions after Swansea City are booed off by some sections of their support following their draw with Preston North End.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx0535v9419eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 16:20:51 GMT"
-    },
-    {
-      "title": "Lawlor return delayed after injuring same hamstring",
-      "description": "Cardiff City and Wales centre-back Dylan Lawlor will have to wait for his return to action after injuring the same hamstring which has kept him out for two months.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3n0l0z7rg19o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 16:20:09 GMT"
-    },
-    {
-      "title": "Cardiff continue derby dominance against Dragons",
-      "description": "Cardiff continue their dominance against Dragons with a 22nd successive win over their Welsh rivals.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 17:13:29 GMT"
-    },
-    {
-      "title": "Dwy ddynes wedi eu harestio ar amheuaeth o lofruddio dynes 60 oed ym Mhenmaenmawr",
+      "title": "Arestio dwy ddynes ar amheuaeth o lofruddio dynes 60 oed ym Mhenmaenmawr",
       "description": "Mae dwy ddynes wedi cael eu harestio ar amheuaeth o lofruddiaeth wedi i ddynes 60 oed farw yn dilyn ymosodiad ym Mhenmaenmawr.",
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cvj662z7dje4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
@@ -198,18 +184,18 @@
       "published": "Sun, 20 Dec 2026 08:05:11 GMT"
     },
     {
-      "title": "'Dim modd cynnig codiad cyflog uwch na 3.5% i benaethiaid ysgol'",
-      "description": "O ddechrau mis Ionawr mae aelodau NAHT Cymru yn bwriadu gweithredu'n ddiwydiannol yn sgil diffyg cytundeb â Llywodraeth Cymru ynghylch cyflogau.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c5rmggvg9e3jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sun, 20 Dec 2026 12:04:43 GMT"
-    },
-    {
       "title": "'Traddodiad hyfryd': Parti Nadolig i blant Ysgol Pendalar gan ddisgyblion Ysgol Brynrefail",
       "description": "Dros y misoedd diwethaf mae criw chweched dosbarth Ysgol Brynrefail wedi bod yn codi arian i gynnal parti Nadolig i ddisgyblion Ysgol Pendalar.",
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cw0k6dm8gv80o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sun, 20 Dec 2026 06:58:00 GMT"
+    },
+    {
+      "title": "'Dim modd cynnig codiad cyflog uwch na 3.5% i benaethiaid ysgol'",
+      "description": "O ddechrau mis Ionawr mae aelodau NAHT Cymru yn bwriadu gweithredu'n ddiwydiannol yn sgil diffyg cytundeb â Llywodraeth Cymru ynghylch cyflogau.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c5rmggvg9e3jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 20 Dec 2026 12:04:43 GMT"
     }
   ]
 }

@@ -1,5 +1,11 @@
 {
-  "updated_at": "2026-12-20T07:59:19.778904+00:00",
+  "updated_at": "2026-12-20T14:05:07.693640+00:00",
   "source": "Traffic Wales",
-  "items": []
+  "items": [
+    {
+      "title": "A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :",
+      "description": "Description: A4232 : Northbound : A48 Interchange to M4 J33 Capel Llanilltern : Congestion : Delays possible :, Start time: 20/12/2026 13:28 , Expected end time: 20/12/2026 15:28, Severity: Moderate, Source: Welsh Government, Last updated: 20/12/2026 13:28",
+      "url": "https://traffic.wales/road-traffic-alerts/596780"
+    }
+  ]
 }

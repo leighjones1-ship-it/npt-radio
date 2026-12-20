@@ -1,19 +1,12 @@
 {
-  "updated_at": "2026-12-19 21:38 UTC",
+  "updated_at": "2026-12-20 05:35 UTC",
   "events": [
     {
-      "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
-      "description": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
+      "title": "Doctors could have saved my husband's life - but they let him die",
+      "description": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 18:59:36 GMT"
-    },
-    {
-      "title": "Illegal waste from Andy Burnham's constituency to be sent to Welsh landfill",
-      "description": "Hafod tip in Wrexham is receiving waste from the 18,000 tonne-site in Bickershaw, Makerfield.",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gn13qq48jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 13:34:07 GMT"
+      "published": "Sat, 19 Dec 2026 22:01:06 GMT"
     },
     {
       "title": "Wales' longest drought in 20 years comes to an end",
@@ -23,11 +16,39 @@
       "published": "Sat, 19 Dec 2026 19:17:14 GMT"
     },
     {
+      "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
+      "description": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 19 Dec 2026 18:59:36 GMT"
+    },
+    {
+      "title": "Travel disruption expected as millions make their Christmas journeys",
+      "description": "Disruption expected to roads, rail, buses and ferries as people travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2ee0krpgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 19 Dec 2026 22:02:12 GMT"
+    },
+    {
+      "title": "Illegal waste from Andy Burnham's constituency to be sent to Welsh landfill",
+      "description": "Hafod tip in Wrexham is receiving waste from the 18,000 tonne-site in Bickershaw, Makerfield.",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn13qq48jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 19 Dec 2026 13:34:07 GMT"
+    },
+    {
       "title": "Woman who 'couldn't deal with giant spider' called 999",
       "description": "North Wales Police shared the call on social media, as part of the Make the Right Call campaign.",
       "url": "https://www.bbc.co.uk/news/articles/cm36g6n5e0e8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Fri, 18 Dec 2026 17:33:37 GMT"
+    },
+    {
+      "title": "Our restaurant had 100 no-shows or cancellations in one week at the busiest time of year",
+      "description": "One restaurant owner says 40 cancellations in one day cost his business between £2,000 and £3,000.",
+      "url": "https://www.bbc.co.uk/news/articles/ckzd9zqz575vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Fri, 18 Dec 2026 06:12:14 GMT"
     },
     {
       "title": "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
@@ -42,13 +63,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cmvg2g9y41q2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Fri, 18 Dec 2026 20:47:44 GMT"
-    },
-    {
-      "title": "Our restaurant had 100 no-shows or cancellations in one week at the busiest time of year",
-      "description": "One restaurant owner says 40 cancellations in one day cost his business between £2,000 and £3,000.",
-      "url": "https://www.bbc.co.uk/news/articles/ckzd9zqz575vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 18 Dec 2026 06:12:14 GMT"
     },
     {
       "title": "When you hit pause on Grand Theft Auto 6 you hear our music",
@@ -70,20 +84,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Fri, 18 Dec 2026 19:02:05 GMT"
-    },
-    {
-      "title": "Jade's Law to strip killers' parental rights from behind bars",
-      "description": "Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.",
-      "url": "https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 18 Dec 2026 11:00:29 GMT"
-    },
-    {
-      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 18 Dec 2026 06:03:26 GMT"
     },
     {
       "title": "Derek Brockway bids farewell after nearly 30 years presenting Wales' weather",
@@ -142,18 +142,25 @@
       "published": "Sat, 19 Dec 2026 18:30:46 GMT"
     },
     {
+      "title": "Thunder's Williams takes Welsh rugby by storm",
+      "description": "The Celtic Challenge Welsh derby is another chance for Brython Thunder's Amy Williams to show why she has been tipped as a Lions wildcard.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjzx9lq3v3e1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 20 Dec 2026 04:17:02 GMT"
+    },
+    {
+      "title": "Reynolds chat inspires Kabore's first Wrexham goal",
+      "description": "Former Manchester City wing-back Issa Kabore reveals he spoke with co-owner Ryan Reynolds before and after Wrexham's 2-1 win over QPR.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3v3p5ln52o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sun, 20 Dec 2026 04:40:20 GMT"
+    },
+    {
       "title": "Cardiff continue derby dominance against Dragons",
       "description": "Cardiff continue their dominance against Dragons with a 22nd successive win over their Welsh rivals.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sat, 19 Dec 2026 17:13:29 GMT"
-    },
-    {
-      "title": "Parkinson's delight as Wrexham duo earn rewards",
-      "description": "Phil Parkinson shared his delight for goal scorers Issa Kabore and Kieffer Moore as the Wrexham boss revealed co-owner Ryan Reynolds addressed players prior to his side's 2-1 win over Queens Park Rangers.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqdr1rmejek7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 19 Dec 2026 18:06:28 GMT"
     },
     {
       "title": "Lawlor return delayed after injuring same hamstring",
@@ -168,6 +175,13 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cx0535v9419eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sat, 19 Dec 2026 16:20:51 GMT"
+    },
+    {
+      "title": "Parkinson's delight as Wrexham duo earn rewards",
+      "description": "Phil Parkinson shared his delight for goal scorers Issa Kabore and Kieffer Moore as the Wrexham boss revealed co-owner Ryan Reynolds addressed players prior to his side's 2-1 win over Queens Park Rangers.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdr1rmejek7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 19 Dec 2026 18:06:28 GMT"
     },
     {
       "title": "'Ansicrwydd parhaus' wrth i hosbisau plant Cymru wynebu toriadau",

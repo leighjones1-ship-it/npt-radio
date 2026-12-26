@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-26 13:42 UTC",
+  "updated_at": "2026-12-26 22:22 UTC",
   "events": [
+    {
+      "title": "B&M investigated by watchdog after man falsely accused of stealing",
+      "description": "Byron Long said his mental health issues worsened after he was \"branded as a thief\" at the B&M store.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvp223ewwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 21:42:45 GMT"
+    },
+    {
+      "title": "How the 'Hanging Judge' helped a pub become an Instagram hit",
+      "description": "How a Welsh \"Hanging Judge\" helped make a London pub into a notorious 17th century execution spot.",
+      "url": "https://www.bbc.co.uk/news/articles/cjn5vnnpre0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 21:51:30 GMT"
+    },
     {
       "title": "Drink driving killed my little brother and tore a hole in our family",
       "description": "Aled Bowen's sister says her family cannot 'escape' the death of her 18-year-old brother.",
@@ -14,6 +28,13 @@
       "url": "https://www.bbc.co.uk/news/articles/c62kl40g501go?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sat, 26 Dec 2026 08:00:46 GMT"
+    },
+    {
+      "title": "Matthew Rhys gives his New York Christmas a Welsh twist with Dylan Thomas",
+      "description": "The actor says he reads Dylan Thomas' A Child's Christmas in Wales to his children in New York.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjww0730dnvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 15:48:00 GMT"
     },
     {
       "title": "Couple told to move caravan parked outside their flood-wrecked home",
@@ -63,27 +84,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq4gnglr4e81o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Fri, 25 Dec 2026 08:59:46 GMT"
-    },
-    {
-      "title": "Popular festive swim cancelled over safety concerns",
-      "description": "The Walrus Dip was meant to take place on Boxing Day but water safety cover \"could not be secured\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm177l7xnew7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 16:05:21 GMT"
-    },
-    {
-      "title": "Boy, 15, dies after car hits bike on busy road",
-      "description": "The 15-year-old cyclist was pronounced dead at the scene of the crash at Culverhouse Cross.",
-      "url": "https://www.bbc.co.uk/news/articles/cv366p46pypyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 14:32:28 GMT"
-    },
-    {
-      "title": "Tributes paid to grandmother with 'heart of gold' as woman charged with murder",
-      "description": "Claire Hughes from Penmaenmawr was described as having a \"beautiful soul\" by her family.",
-      "url": "https://www.bbc.co.uk/news/articles/c8zxxvpl4yxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 13:18:40 GMT"
     },
     {
       "title": "My festive holiday will be spent building a toilet block for a school in Malawi",
@@ -156,53 +156,32 @@
       "published": "Mon, 10 Nov 2025 06:00:00 GMT"
     },
     {
-      "title": "Dragons aim to finally end 12-year Cardiff hoodoo",
-      "description": "Dragons look to end a 12-year run of 23 consecutive league defeats by Cardiff when the two rivals meet at Rodney Parade on 26 December.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
+      "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+      "description": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 17:22:30 GMT"
+      "published": "Sat, 26 Dec 2026 19:35:10 GMT"
     },
     {
-      "title": "Bristol City hold talks with Oxford boss Ramsey",
-      "description": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "title": "Dragons end 22-game losing streak against Cardiff",
+      "description": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Sat, 26 Dec 2026 13:00:15 GMT"
+      "published": "Sat, 26 Dec 2026 17:15:04 GMT"
     },
     {
-      "title": "Ospreys and Scarlets aim to prove who is best in west",
-      "description": "There will be small piece of history made at St Helen's on 26 December when Ospreys host Scarlets in the first Boxing Day derby at their new Swansea home.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss",
+      "title": "Cardiff's Williams to miss start of Six Nations",
+      "description": "Cardiff lock Teddy Williams to miss Wales' Six Nations campaign after having surgery on knee injury.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0ee1q4ezn1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 17:22:42 GMT"
+      "published": "Sat, 26 Dec 2026 18:28:49 GMT"
     },
     {
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "title": "Consistency key as Wrexham spoil Stoke's party",
+      "description": "Phil Parkinson says Wrexham's consistency has been key to their improved run of form after they ended Stoke City's five-game home winning run.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmz77q5ng99po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 25 Dec 2026 09:43:10 GMT"
-    },
-    {
-      "title": "Welsh sports quiz: 12 months, 12 questions, how many can you get?",
-      "description": "We take you through 2026 month by month to see how well you can remember some of the highlights of Welsh sport over the past year.",
-      "url": "https://www.bbc.co.uk/sport/articles/cmgre828ggk4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 07:41:55 GMT"
-    },
-    {
-      "title": "Triumph, heartache & towels - Welsh football's year",
-      "description": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 07:40:37 GMT"
-    },
-    {
-      "title": "Yfed a gyrru wedi 'chwalu ein teulu'",
-      "description": "Mae chwaer i fachgen a gafodd ei ladd mewn gwrthdrawiad car yn rhybuddio pobl am yr effaith ddinistriol y gall yfed a gyrru ei gael ar deuluoedd.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cwp9d3pg9jg4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 26 Dec 2026 07:08:04 GMT"
+      "published": "Sat, 26 Dec 2026 18:01:35 GMT"
     },
     {
       "title": "Caryl Parry Jones: 'Blynyddoedd o ddioddef yn dawel' gydag iechyd meddwl",
@@ -210,6 +189,13 @@
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cm36619wn2l4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sat, 26 Dec 2026 07:10:34 GMT"
+    },
+    {
+      "title": "Yfed a gyrru wedi 'chwalu ein teulu'",
+      "description": "Mae chwaer i fachgen a gafodd ei ladd mewn gwrthdrawiad car yn rhybuddio pobl am yr effaith ddinistriol y gall yfed a gyrru ei gael ar deuluoedd.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cwp9d3pg9jg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 07:08:04 GMT"
     },
     {
       "title": "Safbwynt Burnham ar ddatganoli yn 'sarhaus' - McAllister",

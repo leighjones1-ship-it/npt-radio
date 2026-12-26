@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-26 06:34 UTC",
+  "updated_at": "2026-12-26 13:42 UTC",
   "events": [
+    {
+      "title": "Drink driving killed my little brother and tore a hole in our family",
+      "description": "Aled Bowen's sister says her family cannot 'escape' the death of her 18-year-old brother.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2l4wj2lzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 07:38:28 GMT"
+    },
+    {
+      "title": "'You can't replace childcare with AI' - nannies on their tech-resistant jobs",
+      "description": "While friends struggle to get work in their favoured areas, some nannies have been in demand.",
+      "url": "https://www.bbc.co.uk/news/articles/c62kl40g501go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 08:00:46 GMT"
+    },
+    {
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "description": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Thu, 24 Dec 2026 18:33:42 GMT"
+    },
+    {
+      "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
+      "description": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
+      "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 11:12:48 GMT"
+    },
     {
       "title": "I spent time in prison but now I cook Christmas meals for those in need",
       "description": "Venues offer free Christmas meals for people struggling with homelessness, loneliness and the cost of living.",
@@ -16,25 +44,11 @@
       "published": "Fri, 25 Dec 2026 08:19:46 GMT"
     },
     {
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "description": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 18:33:42 GMT"
-    },
-    {
       "title": "Our story about an act of kindness went global last Christmas - we hope it inspired others",
       "description": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
       "url": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Fri, 25 Dec 2026 08:31:12 GMT"
-    },
-    {
-      "title": "Church services could be held in pubs and cafes, says archbishop",
-      "description": "The Archbishop of Wales says the church needs to think creatively to attract more people.",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnglr4e81o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 25 Dec 2026 08:59:46 GMT"
     },
     {
       "title": "Cat owner 'stunned' after being reunited with pet missing since April",
@@ -44,11 +58,11 @@
       "published": "Fri, 25 Dec 2026 12:04:10 GMT"
     },
     {
-      "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-      "description": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-      "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+      "title": "Church services could be held in pubs and cafes, says archbishop",
+      "description": "The Archbishop of Wales says the Church needs to think creatively to attract more people.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnglr4e81o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 09:11:00 GMT"
+      "published": "Fri, 25 Dec 2026 08:59:46 GMT"
     },
     {
       "title": "Popular festive swim cancelled over safety concerns",
@@ -65,25 +79,11 @@
       "published": "Thu, 24 Dec 2026 14:32:28 GMT"
     },
     {
-      "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
-      "description": "Hospital de Faro thanked the singer's family for the \"gesture of recognition and affection\".",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 10:57:27 GMT"
-    },
-    {
       "title": "Tributes paid to grandmother with 'heart of gold' as woman charged with murder",
       "description": "Claire Hughes from Penmaenmawr was described as having a \"beautiful soul\" by her family.",
       "url": "https://www.bbc.co.uk/news/articles/c8zxxvpl4yxzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Thu, 24 Dec 2026 13:18:40 GMT"
-    },
-    {
-      "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
-      "description": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
-      "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 17:34:32 GMT"
     },
     {
       "title": "My festive holiday will be spent building a toilet block for a school in Malawi",
@@ -156,11 +156,18 @@
       "published": "Mon, 10 Nov 2025 06:00:00 GMT"
     },
     {
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "title": "Dragons aim to finally end 12-year Cardiff hoodoo",
+      "description": "Dragons look to end a 12-year run of 23 consecutive league defeats by Cardiff when the two rivals meet at Rodney Parade on 26 December.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 25 Dec 2026 09:43:10 GMT"
+      "published": "Thu, 24 Dec 2026 17:22:30 GMT"
+    },
+    {
+      "title": "Bristol City hold talks with Oxford boss Ramsey",
+      "description": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Sat, 26 Dec 2026 13:00:15 GMT"
     },
     {
       "title": "Ospreys and Scarlets aim to prove who is best in west",
@@ -170,11 +177,11 @@
       "published": "Thu, 24 Dec 2026 17:22:42 GMT"
     },
     {
-      "title": "Dragons aim to finally end 12-year Cardiff hoodoo",
-      "description": "Dragons look to end a 12-year run of 23 consecutive league defeats by Cardiff when the two rivals meet at Rodney Parade on 26 December.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 17:22:30 GMT"
+      "published": "Fri, 25 Dec 2026 09:43:10 GMT"
     },
     {
       "title": "Welsh sports quiz: 12 months, 12 questions, how many can you get?",
@@ -191,46 +198,32 @@
       "published": "Thu, 24 Dec 2026 07:40:37 GMT"
     },
     {
-      "title": "Parkinson welcomes Keillor-Dunn's Wrexham return",
-      "description": "Wrexham boss Phil Parkinson says forward Davis Keillor-Dunn will go straight into the squad when he returns from his loan spell at Sheffield Wednesday.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx22l76rg43o?at_medium=RSS&at_campaign=rss",
+      "title": "Yfed a gyrru wedi 'chwalu ein teulu'",
+      "description": "Mae chwaer i fachgen a gafodd ei ladd mewn gwrthdrawiad car yn rhybuddio pobl am yr effaith ddinistriol y gall yfed a gyrru ei gael ar deuluoedd.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cwp9d3pg9jg4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 14:47:59 GMT"
+      "published": "Sat, 26 Dec 2026 07:08:04 GMT"
     },
     {
-      "title": "Wales flanker Botham signs new Cardiff contract",
-      "description": "James Botham joins fellow Wales internationals Ben Thomas and Taine Basham in committing his longer-term future to Cardiff.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss",
+      "title": "Caryl Parry Jones: 'Blynyddoedd o ddioddef yn dawel' gydag iechyd meddwl",
+      "description": "Mae Caryl Parry Jones wedi bod yn trafod ei phrofiad o \"ddioddef yn dawel\" gyda phroblemau iechyd meddwl.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cm36619wn2l4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Thu, 24 Dec 2026 12:30:11 GMT"
+      "published": "Sat, 26 Dec 2026 07:10:34 GMT"
     },
     {
-      "title": "Negeseuon Nadolig: Cydnabod realiti a mynd â'r eglwys at y bobl",
-      "description": "Mae argyfwng costau byw a'r pwysigrwydd o fynd â'r eglwys at y bobl yn cael sylw yn negeseuon Nadolig arweinwyr crefyddol Cymru eleni.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ck622rnvrqpqo?at_medium=RSS&at_campaign=rss",
+      "title": "Safbwynt Burnham ar ddatganoli yn 'sarhaus' - McAllister",
+      "description": "Cyhuddo Andy Burnham a Stephen Kinnock o fod yn \"anonest\" wrth ddadlau yn erbyn mwy o ddatganoli.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c8e33z347524o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 25 Dec 2026 06:57:46 GMT"
+      "published": "Sat, 26 Dec 2026 09:48:28 GMT"
     },
     {
-      "title": "Pryderon am ddyfodol addysg grefyddol yn sgil toriadau Prifysgol Bangor",
-      "description": "Mae pryderon y gallai'r toriadau ym Mhrifysgol Bangor wanhau addysg grefyddol mewn ysgolion yng Nghymru.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ckn99drzez5ro?at_medium=RSS&at_campaign=rss",
+      "title": "Cwis: Edrych yn ôl ar 2026",
+      "description": "Wrth i 2026 ddirwyn i ben, faint ydych chi'n gofio o'r hyn sydd wedi digwydd dros y 12 mis diwethaf?",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cqx22yzd1dj9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Fri, 25 Dec 2026 06:58:36 GMT"
-    },
-    {
-      "title": "Fy Nadolig i: Mirain Iwerydd",
-      "description": "A hithau'n gweithio ar fore Nadolig, sut fydd yr ŵyl eleni yn wahanol i ddathliadau arferol cyflwynydd BBC Radio Cymru?",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cmy4994qnq9lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 25 Dec 2026 07:11:17 GMT"
-    },
-    {
-      "title": "Vlogmas yn helpu merch ifanc i deimlo ysbryd yr ŵyl ar ôl colli ei thad",
-      "description": "Merch o Sir Benfro yn gweld bod rhannu fideos Nadoligaidd fel rhan o Vlogmas yn help iddi deimlo ysbryd yr ŵyl ar ôl colli ei thad.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cm5y172qk0rko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Fri, 25 Dec 2026 06:59:01 GMT"
+      "published": "Sat, 26 Dec 2026 07:12:29 GMT"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 07:37 UTC",
+  "updated_at": "2026-12-29 20:24 UTC",
   "events": [
     {
       "title": "I travelled six hours a day by bus to watch my husband die",
@@ -9,11 +9,39 @@
       "published": "Tue, 29 Dec 2026 07:10:25 GMT"
     },
     {
+      "title": "Police renew appeal into woman's death as inquest opens",
+      "description": "North Wales Police is looking for witnesses and CCTV on the night of the alleged attack on Clare Hughes.",
+      "url": "https://www.bbc.co.uk/news/articles/c62001gw4p7xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Tue, 29 Dec 2026 20:14:52 GMT"
+    },
+    {
+      "title": "Cathedral collection box containing £2,000 stolen",
+      "description": "The theft of the alms box took place at Brecon Cathedral in Powys on Sunday, police say.",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqj1x30nzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Tue, 29 Dec 2026 18:10:45 GMT"
+    },
+    {
       "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
       "description": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
       "url": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Tue, 29 Dec 2026 07:13:33 GMT"
+    },
+    {
+      "title": "Woman, 41, arrested on suspicion of attempted murder after man in hospital with stab wounds",
+      "description": "Officers attend a property in Fishguard after hospital staff report a man with suspected stab wounds.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5yy4p26143o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Tue, 29 Dec 2026 11:40:58 GMT"
+    },
+    {
+      "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+      "description": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Tue, 29 Dec 2026 11:00:35 GMT"
     },
     {
       "title": "Don't miss meningitis vaccine deadline, say parents of uni student who died",
@@ -23,11 +51,11 @@
       "published": "Mon, 28 Dec 2026 07:20:50 GMT"
     },
     {
-      "title": "Two arrested after motorcyclist dies in crash",
-      "description": "An Audi driver and a Suzuki rider have been arrested after a fatal crash between a BMW and Honda motorbike.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy448x7419go?at_medium=RSS&at_campaign=rss",
+      "title": "Man, 45, in court over alleged assault which left man in coma 'gravely ill'",
+      "description": "Gwynfor Bowden, 45, appears in court following an alleged incident on Malpas Road, Newport.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz661g2y3x0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 15:57:32 GMT"
+      "published": "Tue, 29 Dec 2026 12:13:53 GMT"
     },
     {
       "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
@@ -44,6 +72,13 @@
       "published": "Sun, 27 Dec 2026 15:45:04 GMT"
     },
     {
+      "title": "Two arrested after motorcyclist dies in crash",
+      "description": "An Audi driver and a Suzuki rider have been arrested after a fatal crash between a BMW and Honda motorbike.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy448x7419go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Mon, 28 Dec 2026 15:57:32 GMT"
+    },
+    {
       "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
       "description": "Outsider Fishery Lane wins the Welsh Grand National over the fences at Chepstow.",
       "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss",
@@ -51,39 +86,11 @@
       "published": "Mon, 28 Dec 2026 15:31:23 GMT"
     },
     {
-      "title": "Man charged with GBH after attempted murder arrest",
-      "description": "A man has been charged with grievous bodily harm after an attempted murder investigation in Newport.",
-      "url": "https://www.bbc.co.uk/news/articles/c61ww07979ddo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 21:10:00 GMT"
-    },
-    {
-      "title": "B&M facial recognition error investigated by watchdog after man falsely accused of stealing",
-      "description": "Byron Long said his mental health issues worsened after he was \"branded as a thief\".",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvp223ewwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sun, 27 Dec 2026 07:37:06 GMT"
-    },
-    {
-      "title": "Man, 38, charged after stabbing in city centre",
-      "description": "Officers were called to the scene on Wind Street, Swansea, in the early hours of Sunday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ckwyy7ep2qrxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 12:13:10 GMT"
-    },
-    {
       "title": "How the 'Hanging Judge' helped a pub become an Instagram hit",
       "description": "How a Welsh judge continues to remind a London pub of its past as a notorious 17th Century execution spot.",
       "url": "https://www.bbc.co.uk/news/articles/cjn5vnnpre0do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Sun, 27 Dec 2026 07:28:27 GMT"
-    },
-    {
-      "title": "Drink driving killed my little brother and tore a hole in our family",
-      "description": "Aled Bowen's sister says her family cannot 'escape' the death of her 18-year-old brother.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2l4wj2lzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Sat, 26 Dec 2026 07:38:28 GMT"
     },
     {
       "title": "'You can't replace childcare with AI' - nannies on their tech-resistant jobs",
@@ -184,6 +191,13 @@
       "published": "Mon, 10 Nov 2025 06:00:00 GMT"
     },
     {
+      "title": "Cardiff recall Wilde from Ospreys ahead of Welsh derby",
+      "description": "Cardiff Rugby recall fly-half Harri Wilde from his loan at Ospreys after losing Jarrod Evans to injury.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3y005vkxr2lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Wales",
+      "published": "Tue, 29 Dec 2026 15:18:01 GMT"
+    },
+    {
       "title": "The Welshman trying to improve world's second-worst team",
       "description": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
@@ -191,39 +205,32 @@
       "published": "Tue, 29 Dec 2026 04:45:25 GMT"
     },
     {
-      "title": "Welsh rugby's reasons to be optimistic in 2027",
-      "description": "If Welsh rugby taught us anything in 2026, it's that pessimism isn't always rewarded, writes Gareth Rhys Owen.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
+      "title": "Scarlets sign Leinster's Soroka on short-term deal",
+      "description": "Scarlets have signed back-rower Alex Soroka on a three-month loan deal from fellow URC side Leinster.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z99n3kv8q7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 04:28:56 GMT"
+      "published": "Tue, 29 Dec 2026 13:35:37 GMT"
     },
     {
-      "title": "Swansea confirm exit of winger Ronald for Mexico",
-      "description": "Swansea confirm the departure of Ronald for Mexico after three years with the Championship club.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0jjn0z25ydo?at_medium=RSS&at_campaign=rss",
+      "title": "Dynes 60 oed o Benmaenmawr wedi marw o anafiadau i'w phen a'i gwddf, yn ôl cwest",
+      "description": "Mae cwest wedi clywed bod dynes 60 oed a fu farw yn dilyn ymosodiad honedig ym Mhenmaenmawr wedi dioddef anafiadau i'w phen a'i gwddf.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cxp88yze1476o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 16:00:54 GMT"
+      "published": "Tue, 29 Dec 2026 18:25:08 GMT"
     },
     {
-      "title": "Wrexham lucky to have key duo at club - Jones",
-      "description": "Wrexham first-team coach David Jones lauds the experience of sporting director Steve Nickson and interim CEO Shaun Harvey ahead of the January transfer window.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vggm0v8jk4o?at_medium=RSS&at_campaign=rss",
+      "title": "Hen ysbyty iechyd meddwl bellach yn rhoi cymorth i gannoedd o bobl bob mis",
+      "description": "Mae 'na obaith y gallai canolfan sy'n gartref i 20 o elusennau a phrosiectau cymunedol osod cynsail i fentrau tebyg yn y dyfodol.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ckz66j0g2x89o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 14:55:34 GMT"
+      "published": "Tue, 29 Dec 2026 13:15:16 GMT"
     },
     {
-      "title": "Swans must become more ruthless - Stewart",
-      "description": "Ross Stewart says Swansea City must be better in both boxes if they are to turn disappointing draws into valuable victories.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c69qqjyp353xo?at_medium=RSS&at_campaign=rss",
+      "title": "Dyn 59 oed wedi marw yn dilyn gwrthdrawiad yng Ngwynedd",
+      "description": "Mae dyn 59 oed wedi marw yn dilyn gwrthdrawiad yng Ngwynedd.",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cj5yy4q4v7glo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 13:54:40 GMT"
-    },
-    {
-      "title": "Bristol City given permission to hold talks with Ramsey",
-      "description": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 13:18:45 GMT"
+      "published": "Tue, 29 Dec 2026 14:31:12 GMT"
     },
     {
       "title": "'Chwe awr o daith bob dydd i weld fy ngŵr cyn iddo farw - ges i fy nhwyllo'",
@@ -231,27 +238,6 @@
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6742e7ee7exo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Wales",
       "published": "Tue, 29 Dec 2026 07:11:10 GMT"
-    },
-    {
-      "title": "Comisiynydd y Gymraeg yn ymchwilio i'r newidiadau i Radio Cymru",
-      "description": "Bydd y Comisiynydd yn ymchwilio i weld a roddodd y BBC ystyriaeth briodol i effaith y toriadau ar y Gymraeg.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c3x22j9z725vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Tue, 29 Dec 2026 07:14:15 GMT"
-    },
-    {
-      "title": "Trosolwg o dimau rhyngwladol Cymru: Gwelliant annisgwyl a gobaith?",
-      "description": "Cennydd Davies sy'n asesu drama'r byd rygbi yng Nghymru dros y 12 mis diwethaf.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c8wyyl7w1xepo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Tue, 29 Dec 2026 07:17:33 GMT"
-    },
-    {
-      "title": "Rhai grwpiau 'heb gynrychiolaeth ddigonol' ymysg dysgwyr Cymraeg",
-      "description": "Mae 95% o ddysgwyr Cymraeg yn cofnodi ethnigrwydd gwyn a 65% yn fenywaidd yn ôl ystadegau diweddar.",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c67448k3jz4vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News Wales",
-      "published": "Mon, 28 Dec 2026 06:57:25 GMT"
     }
   ]
 }

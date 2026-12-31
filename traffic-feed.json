@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-31T03:45:47.356138+00:00",
+  "updated_at": "2026-12-31T11:42:53.754020+00:00",
   "source": "Traffic Wales",
   "items": [
+    {
+      "title": "A465 : Both directions : Hirwaun : 01/01/27-31/03/27 0600 : roundabout A4059 Improvement work : Closed : Diversions in place :",
+      "description": "Description: A465 : Both directions : Hirwaun : 01/01/27-31/03/27 0600 : roundabout A4059 Improvement work : Closed : Diversions in place :, Start time: 01/01/2027 6:00 , End Date: 31/03/2027 6:00, Severity: Road closure, Source: Welsh Government, Last updated: 31/12/2026 10:39",
+      "url": "https://traffic.wales/road-traffic-alerts/596894"
+    },
     {
       "title": "A483 : Both directions : Llandrindod Wells : Improvement work : Narrow lanes : STOP/GO in use : Delays possible : 04/01/27-05/01/27 0800-1800 :",
       "description": "Description: A483 : Both directions : Llandrindod Wells : Improvement work : Narrow lanes : STOP/GO in use : Delays possible : 04/01/27-05/01/27 0800-1800 :, Start time: 04/01/2027 8:00 , End Date: 05/01/2027 18:00, Severity: Moderate, Source: Welsh Government, Last updated: 22/12/2026 10:59",
